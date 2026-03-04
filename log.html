@@ -5,16 +5,60 @@
 <meta http-equiv="Pragma" content="no-cache">
 <meta http-equiv="Expires" content="-1">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta content="Robot Framework 4.1.3 (Python 2.7.16 on darwin)" name="Generator">
+<meta content="Robot Framework 7.4.1 (Python 3.12.1 on win32)" name="Generator">
 <link rel="icon" type="image/x-icon" href="data:image/x-icon;base64,AAABAAEAEBAAAAEAIABoBAAAFgAAACgAAAAQAAAAIAAAAAEAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKcAAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAAqAAAAAAAAAAAAAAAAAAAALIAAAD/AAAA4AAAANwAAADcAAAA3AAAANwAAADcAAAA3AAAANwAAADcAAAA4AAAAP8AAACxAAAAAAAAAKYAAAD/AAAAuwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAC/AAAA/wAAAKkAAAD6AAAAzAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAN8AAAD/AAAA+gAAAMMAAAAAAAAAAgAAAGsAAABrAAAAawAAAGsAAABrAAAAawAAAGsAAABrAAAADAAAAAAAAADaAAAA/wAAAPoAAADDAAAAAAAAAIsAAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAANEAAAAAAAAA2gAAAP8AAAD6AAAAwwAAAAAAAAAAAAAAMgAAADIAAAAyAAAAMgAAADIAAAAyAAAAMgAAADIAAAAFAAAAAAAAANoAAAD/AAAA+gAAAMMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADaAAAA/wAAAPoAAADDAAAAAAAAADwAAAB8AAAAAAAAAGAAAABcAAAAAAAAAH8AAABKAAAAAAAAAAAAAAAAAAAA2gAAAP8AAAD6AAAAwwAAAAAAAADCAAAA/wAAACkAAADqAAAA4QAAAAAAAAD7AAAA/wAAALAAAAAGAAAAAAAAANoAAAD/AAAA+gAAAMMAAAAAAAAAIwAAAP4AAAD/AAAA/wAAAGAAAAAAAAAAAAAAAMkAAAD/AAAAigAAAAAAAADaAAAA/wAAAPoAAADDAAAAAAAAAAAAAAAIAAAAcAAAABkAAAAAAAAAAAAAAAAAAAAAAAAAEgAAAAAAAAAAAAAA2gAAAP8AAAD7AAAAywAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAN4AAAD/AAAAqwAAAP8AAACvAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAALIAAAD/AAAAsgAAAAAAAAC5AAAA/wAAAMoAAADAAAAAwAAAAMAAAADAAAAAwAAAAMAAAADAAAAAwAAAAMkAAAD/AAAAvAAAAAAAAAAAAAAAAAAAAKwAAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAA/wAAAP8AAAD/AAAArQAAAAAAAAAAwAMAAIABAAAf+AAAP/wAAD/8AAAgBAAAP/wAAD/8AAA//AAAJIwAADHEAAA//AAAP/wAAB/4AACAAQAAwAMAAA==">
-<style media="all" type="text/css">
+<style media="all">
+:root {
+    --text-color: black;
+    --background-color: white;
+    --primary-color: #ddd;
+    --secondary-color: #ccc;
+    --link-color: #15c;
+    --link-hover-color: #61c;
+    --highlight-color: #eee;
+    --target-color: #f9f9f9;
+    --pass-color: #97bd61;
+    --fail-color: #ce3e01;
+    --warn-color: #fed84f;
+    --pass-link-color: #098a09;
+    --warn-link-color: #927201;
+    --fail-link-color: #ce3e01;
+    --ascending-icon: url(data:image/gif;base64,R0lGODlhCwAJAKEAAAAAAH9/fwAAAAAAACH5BAEAAAIALAAAAAALAAkAAAIUlBWnFr3cnIr0WQOyBmvzp13CpxQAOw==);
+    --descending-icon: url(data:image/gif;base64,R0lGODlhCwAJAKEAAAAAAH9/fwAAAAAAACH5BAEAAAIALAAAAAALAAkAAAIUlAWnBr3cnIr0WROyDmvzp13CpxQAOw==);
+}
+@media (prefers-color-scheme: dark) {
+    :root {
+        color-scheme: dark;
+    }
+}
+[data-theme="dark"] {
+    --text-color: #e2e1d7;
+    --background-color: #1c2227;
+    --primary-color: #26373b;
+    --secondary-color: #424f5a;
+    --link-color: #8cc4ff;
+    --link-hover-color: #bb86fc;
+    --highlight-color: #002b36;
+    --target-color: #1a252e;
+    --pass-link-color: #97bd61;
+    --warn-link-color: #fed84f;
+    --fail-link-color: #ff9b8f;
+    --ascending-icon: url(data:image/gif;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAJAgMAAACZCj6+AAAAAXNSR0IB2cksfwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAlQTFRFAAAAfn5+////f/cqYgAAAAN0Uk5TAP//RFDWIQAAACdJREFUeJxjYHBgYGAMYGBgDWFgEA1lAAOtVQwMXCsYGJgWADkNDAA78QP9oKr7vwAAAABJRU5ErkJggg==);
+    --descending-icon: url(data:image/gif;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAJAgMAAACZCj6+AAAAAXNSR0IB2cksfwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAlQTFRFAAAA////fn5+K6jOaAAAAAN0Uk5TAP//RFDWIQAAACdJREFUeJxjYHBgYGAMYGBgDWFgEA1lAAOtVQwMXCsYGJgWADkNDAA78QP9oKr7vwAAAABJRU5ErkJggg==);
+}
 /* Generic and misc styles */
 body {
     font-family: Helvetica, sans-serif;
     font-size: 0.8em;
-    color: black;
+    color: black; /* Fallback value */
+    color: var(--text-color);
     padding: 6px;
-    background: white;
+    background: white; /* Fallback value */
+    background: var(--background-color);
+    margin-left: 15px;
+}
+body[theme-toggled] {
+    transition: background 0.3s, background-color 0.3s, color 0.3s, border-color 0.3s;
 }
 table {
     table-layout: fixed;
@@ -29,20 +73,37 @@ br {
     mso-data-placement: same-cell; /* maintain line breaks in Excel */
 }
 hr {
-    background: #ccc;
+    background: #ccc; /* Fallback value */
+    background: var(--secondary-color);
     height: 1px;
     border: 0;
 }
 a, a:link, a:visited {
     text-decoration: none;
-    color: #15c;
+    color: #15c; /* Fallback value */
+    color: var(--link-color);
 }
 a > img {
-    border: 1px solid #15c !important;
+    border-width: 1px !important;
+    border-style: solid !important;
+    border-color: #15c !important; /* Fallback value */
+    border-color: var(--link-color) !important;
 }
 a:hover, a:active {
     text-decoration: underline;
-    color: #61c;
+    color: #61c; /* Fallback value */
+    color: var(--link-hover-color);
+}
+select {
+    background-color: white; /* Fallback value */
+    background-color: var(--background-color);
+    color: black; /* Fallback value */
+    color: var(--text-color);
+    border-width: 2px;
+    border-style: solid;
+    border-color: #ccc; /* Fallback value */
+    border-color: var(--secondary-color);
+    border-radius: 4px;
 }
 .parent-name {
     font-size: 0.7em;
@@ -55,15 +116,16 @@ a:hover, a:active {
 #header {
     width: 65em;
     height: 3em;
-    margin: 6px 0;
+    margin: 1em 0 0 0;
 }
 h1 {
     float: left;
-    margin: 0 0 0.5em 0;
+    margin: 0 0 1em 0;
     width: 75%;
 }
 h2 {
     clear: left;
+    margin: 1.5em 0 0.5em 0;
 }
 #generated {
     float: right;
@@ -83,14 +145,17 @@ h2 {
 }
 /* Status text colors -- !important allows using them in links */
 .fail {
-    color: #ce3e01 !important;
+    color: #ce3e01 !important; /* Fallback value */
+    color: var(--fail-link-color) !important;
     font-weight: bold;
 }
 .pass {
-    color: #098a09 !important;
+    color: #098a09 !important; /* Fallback value */
+    color: var(--pass-link-color) !important;
 }
 .skip {
-    color: #927201 !important;
+    color: #927201 !important; /* Fallback value */
+    color: var(--warn-link-color) !important;
     font-weight: bold;
 }
 .label {
@@ -98,26 +163,37 @@ h2 {
     font-size: 0.75em;
     letter-spacing: 1px;
     white-space: nowrap;
-    color: black;
-    background-color: #ddd;
+    color: black; /* Fallback value */
+    color: var(--text-color);
+    background-color: #ddd; /* Fallback value */
+    background-color: var(--primary-color);
     border-radius: 3px;
 }
-.label.debug, .label.trace, .label.error, .label.keyword {
+/* https://stackoverflow.com/questions/75238633 */
+@supports (-moz-appearance: none) {
+    .label {
+        padding-top: 4px;
+    }
+}
+.label.debug, .label.trace, .label.error {
     letter-spacing: 0;
 }
 .label.pass, .label.fail, .label.error, .label.skip, .label.warn {
     font-weight: bold;
 }
 .label.pass {
-    background-color: #97bd61;
+    background-color: #97bd61; /* Fallback value */
+    background-color: var(--pass-color);
     color: #000 !important;
 }
 .label.fail, .label.error {
-    background-color: #ce3e01;
+    background-color: #ce3e01; /* Fallback value */
+    background-color: var(--fail-color);
     color: #fff !important;
 }
 .label.skip, .label.warn {
-    background-color: #fed84f;
+    background-color: #fed84f; /* Fallback value */
+    background-color: var(--warn-color);
     color: #000 !important;
 }
 /* Top right header */
@@ -146,7 +222,8 @@ h2 {
     padding: 0.3em 0;
     font-size: 0.9em;
     border-bottom-left-radius: 4px;
-    background: #ddd;
+    background: #ddd; /* Fallback value */
+    background: var(--primary-color);
 }
 /* Statistics table */
 .statistics {
@@ -156,15 +233,20 @@ h2 {
     margin-bottom: 1em;
 }
 .statistics tr:hover {
-    background: #f4f4f4;
+    background: #eee; /* Fallback value */
+    background: var(--highlight-color);
     cursor: pointer;
 }
 .statistics th, .statistics td {
-    border: 1px solid #ccc;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #ccc; /* Fallback value */
+    border-color: var(--secondary-color);
     padding: 0.1em 0.3em;
 }
 .statistics th {
-    background-color: #ddd;
+    background-color: #ddd; /* Fallback value */
+    background-color: var(--primary-color);
     padding: 0.2em 0.3em;
 }
 .statistics td {
@@ -200,27 +282,33 @@ th.stats-col-graph:hover {
 }
 /* Statistics graph */
 .graph, .empty-graph {
-    border: 1px solid #ccc;
+    border-width: 1px;
+    border-style: solid;
+    border-color: #ccc; /* Fallback value */
+    border-color: var(--secondary-color);
     width: auto;
     height: 7px;
     padding: 0;
-    background: #aaa;
 }
 .empty-graph {
-    background: #eee;
+    background: #eee; /* Fallback value */
+    background: var(--highlight-color);
 }
 .pass-bar, .fail-bar, .skip-bar {
     float: left;
     height: 100%;
 }
 .fail-bar {
-    background: #ce3e01;
+    background: #ce3e01; /* Fallback value */
+    background: var(--fail-color);
 }
 .pass-bar {
-    background: #97bd61;
+    background: #97bd61; /* Fallback value */
+    background: var(--pass-color);
 }
 .skip-bar {
-    background: #fed84f;
+    background: #fed84f; /* Fallback value */
+    background: var(--warn-color);
 }
 /* Tablesorter - adapted from provided Blue Skin */
 .tablesorter-header {
@@ -230,126 +318,185 @@ th.stats-col-graph:hover {
     cursor: pointer;
 }
 .tablesorter-header:hover {
-    background-color: #ccc;
+    background-color: #ccc; /* Fallback value */
+    background-color: var(--secondary-color);
 }
 .tablesorter-headerAsc {
-    background-image: url(data:image/gif;base64,R0lGODlhCwAJAKEAAAAAAH9/fwAAAAAAACH5BAEAAAIALAAAAAALAAkAAAIUlBWnFr3cnIr0WQOyBmvzp13CpxQAOw==);
-    background-color: #ccc !important;
+    background-image: url(data:image/gif;base64,R0lGODlhCwAJAKEAAAAAAH9/fwAAAAAAACH5BAEAAAIALAAAAAALAAkAAAIUlBWnFr3cnIr0WQOyBmvzp13CpxQAOw==); /* Fallback value */
+    background-image: var(--ascending-icon);
+    background-color: #ccc !important; /* Fallback value */
+    background-color: var(--secondary-color) !important;
 }
 .tablesorter-headerDesc {
-    background-image: url(data:image/gif;base64,R0lGODlhCwAJAKEAAAAAAH9/fwAAAAAAACH5BAEAAAIALAAAAAALAAkAAAIUlAWnBr3cnIr0WROyDmvzp13CpxQAOw==);
-    background-color: #ccc !important;
+    background-image: url(data:image/gif;base64,R0lGODlhCwAJAKEAAAAAAH9/fwAAAAAAACH5BAEAAAIALAAAAAALAAkAAAIUlAWnBr3cnIr0WROyDmvzp13CpxQAOw==); /* Fallback value */
+    background-image: var(--descending-icon);
+    background-color: #ccc !important; /* Fallback value */
+    background-color: var(--secondary-color) !important;
 }
 .sorter-false {
     background-image: none;
     cursor: default;
 }
 .sorter-false:hover {
-    background-color: #ddd;
+    background-color: #ddd; /* Fallback value */
+    background-color: var(--primary-color);
+}
+#theme-toggle {
+    position: fixed;
+    right: 0;
+    bottom: 0;
+    width: 28px;
+    height: 28px;
+    border: none;
+    padding: 4px;
+    z-index: 1000;
+    border-top-left-radius: 3px;
+    border-top-right-radius: 3px;
+    background: var(--highlight-color);
+}
+[data-theme="dark"] .dark-mode-icon,
+[data-theme="light"] .light-mode-icon {
+    display: none;
+}
+[data-theme="dark"] .light-mode-icon,
+[data-theme="light"] .dark-mode-icon {
+    display: block;
 }
 </style>
-<style media="all" type="text/css">
+<style media="all">
 /* Icons are from Open Iconic <https://useiconic.com/open/>.
    Licensed under the MIT License. */
+:root {
+    --icon-filter: invert(0);
+    --icon-highlight: var(--secondary-color);
+    --elapsed-color: #666;
+}
+/* @media (prefers-color-scheme: dark) { */
+[data-theme="dark"] {
+    --icon-filter: invert(1);
+    --icon-highlight: #a39990;
+    --elapsed-color: #999;
+}
 /* Containers */
-.suite, .test, #errors {
-    border: 1px solid #ccc;
-    padding: 0.3em 0.2em;
-    margin: 0.2em 0;
+.suite, .test, #errors, #errors .messages {
+    border-color: #ccc; /* Fallback value */
+    border-color: var(--secondary-color);
+    border-width: 1px;
+    border-style: solid;
+    padding: 5px;
+    margin-top: 5px;
 }
 .test {
     border-style: dashed;
 }
-#errors, .messages {
+.messages {
     width: 100%;
     border-spacing: 0;
+    padding: 0 5px;
 }
 .children {
     display: none;
-    margin-left: 1.4em;
+    margin-left: 18px;
+    margin-top: 2px;
 }
-.suite, .test, .keyword {
-    margin-left: -0.2em;
+#errors .children {
+    margin-left: 22px;
 }
-#s1, .suite > .children > .keyword {
-    margin-left: 0;
+.suite, .test {
+    margin-left: -5px;
+}
+#s1, #errors {
+    margin: 0;
 }
 /* Suite, test and kw headers */
 .element-header {
+    display: flex;
+    align-items: center;
+    padding: 2px;
     border: 1px solid transparent;
     border-radius: 2px;
-    position: relative;
 }
 .element-header:hover {
     cursor: pointer;
-    background-color: #eee;
-    border-color: #ccc;
+    background-color: #eee; /* Fallback value */
+    background-color: var(--highlight-color);
+    border-color: #ccc; /* Fallback value */
+    border-color: var(--secondary-color);
 }
 .element-header-toggle {
-    position: absolute;
-    left: 3px;
-    top: 5px;
+    margin: 0 4px 0 2px;
+    height: 11px;
+    width: 11px;
+    min-width: 11px;
+    background-size: 6px 6px;
     background-repeat: no-repeat;
     background-position: center;
-    background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAAAGCAQAAABKxSfDAAAAAmJLR0QA/4ePzL8AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQfeCR0JChSkZz20AAAAGklEQVQI12NgQAKMDKzInP8IDhOqMk4G7AAANQwBE427PYUAAAAASUVORK5CYII=);
     background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHZpZXdCb3g9IjAgMCA4IDgiPgogIDxwYXRoIGQ9Ik0wIDB2Mmg4di0yaC04eiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAzKSIgLz4KPC9zdmc+), none;
-    height: 10px;
-    width: 10px;
-    background-size: 6px 6px;
-    border: 1px solid #ccc;
+    filter: var(--icon-filter);
+    border-color: #ccc; /* Fallback value */
+    border-color: var(--icon-highlight);
+    border-width: 1px;
+    border-style: solid;
     border-radius: 2px;
 }
 .closed > .element-header-toggle {
-    background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAYAAAAGCAQAAABKxSfDAAAAAmJLR0QA/4ePzL8AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQfeCR0JCDHdVYtxAAAAM0lEQVQI103MMQqAMBQFwVHyITaB3P+W1sKzSBC3mW6hRFw0pUB5DvF1bu9FN0RM3X/wAk98CUnvFTakAAAAAElFTkSuQmCC);
     background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHZpZXdCb3g9IjAgMCA4IDgiPgogIDxwYXRoIGQ9Ik0zIDB2M2gtM3YyaDN2M2gydi0zaDN2LTJoLTN2LTNoLTJ6IiAvPgo8L3N2Zz4=), none;
 }
 .element-header:hover > .element-header-toggle {
-    background-color: #ccc;
+    background-color: #ccc; /* Fallback value */
+    background-color: var(--icon-highlight);
 }
-.element-header-right:hover ~ .element-header-toggle {
+.element-header-menu:hover ~ .element-header-toggle {
     background-color: transparent;
 }
-.element-header-left {
-    padding: 3px 80px 3px 20px;
-}
-.element-header-right {
-    position: absolute;
-    right: 0;
-    top: 0;
-    padding: 3px;
+.element-header-menu {
+    margin: 0 2px 0 4px;
     cursor: default;
+}
+.name, .arg, .assign {
+    margin-left: 7px;
+    white-space: pre-wrap;
 }
 .name {
     font-weight: bold;
 }
 .elapsed {
-    float: right;
-    color: #666;
-    padding-left: 1em;
+    margin-left: auto;
+    padding-left: 0.5em;
+    color: #666; /* Fallback value */
+    color: var(--elapsed-color);
+    font-size: 0.9em;
+}
+/* https://stackoverflow.com/questions/75238633 */
+@supports (-moz-appearance: none) {
+    .name, .arg, .assign, .elapsed {
+        padding-top: 3px;
+    }
 }
 .link {
-    background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAALEwAACxMBAJqcGAAAAHlJREFUGJVtzrEJwmAQBtCn6ASuIKTIBhY2gmghBiJYB1udwk10B8FJbKMBcQFbtbkfJHrVwfu+4/idJR64Y9H7E3higj5O3S8Y44ApLnjhnXCNGhV2yNGggDJwiC02gavUbpDFvscRo4QdXOMKDHBufz3HLYKzNn4AbSkV3fncGQYAAAAASUVORK5CYII=);
     background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHZpZXdCb3g9IjAgMCA4IDgiPgogIDxwYXRoIGQ9Ik01Ljg4LjAzYy0uMTguMDEtLjM2LjAzLS41My4wOS0uMjcuMS0uNTMuMjUtLjc1LjQ3YS41LjUgMCAxIDAgLjY5LjY5Yy4xMS0uMTEuMjQtLjE3LjM4LS4yMi4zNS0uMTIuNzgtLjA3IDEuMDYuMjIuMzkuMzkuMzkgMS4wNCAwIDEuNDRsLTEuNSAxLjVjLS40NC40NC0uOC40OC0xLjA2LjQ3LS4yNi0uMDEtLjQxLS4xMy0uNDEtLjEzYS41LjUgMCAxIDAtLjUuODhzLjM0LjIyLjg0LjI1Yy41LjAzIDEuMi0uMTYgMS44MS0uNzhsMS41LTEuNWMuNzgtLjc4Ljc4LTIuMDQgMC0yLjgxLS4yOC0uMjgtLjYxLS40NS0uOTctLjUzLS4xOC0uMDQtLjM4LS4wNC0uNTYtLjAzem0tMiAyLjMxYy0uNS0uMDItMS4xOS4xNS0xLjc4Ljc1bC0xLjUgMS41Yy0uNzguNzgtLjc4IDIuMDQgMCAyLjgxLjU2LjU2IDEuMzYuNzIgMi4wNi40Ny4yNy0uMS41My0uMjUuNzUtLjQ3YS41LjUgMCAxIDAtLjY5LS42OWMtLjExLjExLS4yNC4xNy0uMzguMjItLjM1LjEyLS43OC4wNy0xLjA2LS4yMi0uMzktLjM5LS4zOS0xLjA0IDAtMS40NGwxLjUtMS41Yy40LS40Ljc1LS40NSAxLjAzLS40NC4yOC4wMS40Ny4wOS40Ny4wOWEuNS41IDAgMSAwIC40NC0uODhzLS4zNC0uMi0uODQtLjIyeiIKICAvPgo8L3N2Zz4=), none;
 }
 .expand {
-    background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAALEwAACxMBAJqcGAAAADtJREFUGJVjYCACKDAwMByA0ljFDjAwMPxnYGB4ABVQgLL/Q+VQBB6gseGmIivCkERXhFUSWRFOSawAAEl7E3uv1iMcAAAAAElFTkSuQmCC);
     background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHZpZXdCb3g9IjAgMCA4IDgiPgogIDxwYXRoIGQ9Ik0xLjUgMGwtMS41IDEuNSA0IDQgNC00LTEuNS0xLjUtMi41IDIuNS0yLjUtMi41eiIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAxKSIgLz4KPC9zdmc+), none;
 }
 .collapse {
-    background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAgAAAAICAYAAADED76LAAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAALEwAACxMBAJqcGAAAAC5JREFUGJVjYCARNEAxTsn/UIyhCFkSQxG6ThQ+C5IpjWhG1yNb4YDFTdjEMAEACi8Q++9Y9TAAAAAASUVORK5CYII=);
     background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHZpZXdCb3g9IjAgMCA4IDgiPgogIDxwYXRoIGQ9Ik00IDBsLTQgNCAxLjUgMS41IDIuNS0yLjUgMi41IDIuNSAxLjUtMS41LTQtNHoiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMSkiIC8+Cjwvc3ZnPg==), none;
 }
 .expand, .collapse, .link {
     float: left;
     display: block;
     visibility: hidden;
-    margin: 0 4px;
+    margin: 0 3px;
     height: 14px;
     width: 14px;
     background-size: 8px 8px;
     background-repeat: no-repeat;
     background-position: center;
-    border: 1px solid #ccc;
+    filter: var(--icon-filter);
+    border-color: #ccc; /* Fallback value */
+    border-color: var(--icon-highlight);
+    border-width: 1px;
+    border-style: solid;
     border-radius: 2px;
 }
 .link {
@@ -359,26 +506,22 @@ th.stats-col-graph:hover {
     visibility: visible;
 }
 .expand:hover, .collapse:hover, .link:hover {
-    background-color: #ccc;
+    background-color: #ccc; /* Fallback value */
+    background-color: var(--icon-highlight);
 }
 /* Messages and errors */
+.message-row {
+    height: 20px;
+}
 .messages .time, .messages .message {
     font-family: monospace;
     font-size: 1.1em;
 }
-#errors .message {
-    font-family: monospace;
-    font-size: 1.2em;
-}
-.message-row {
-    height: 20px;
-}
-.time {
+.messages .time {
     width: 7.5em;
 }
-.error-time {
-    width: 11em;
-    font-size: 0.9em;
+#errors .time {
+    width: 12.5em;
     white-space: nowrap;
 }
 .level {
@@ -398,13 +541,17 @@ th.stats-col-graph:hover {
     background-position: center;
 }
 .message-row:hover .select-message div {
-    background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAwAAAAMCAQAAAD8fJRsAAAAAmJLR0QA/4ePzL8AAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQfeCR0MOzhWKZQOAAAASUlEQVQY032PsRHAIAwDX9BkicD+W8UMEqegAQJWKZ/+3sLZJhFGQEZzNaIa4ibh66En867VNaIeoP5WppNuIGoAlOm3g5VC1AdYeQv1BZPRSgAAAABJRU5ErkJggg==);
     background-image: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4IiBoZWlnaHQ9IjgiIHZpZXdCb3g9IjAgMCA4IDgiPgogIDxwYXRoIGQ9Ik0wIDB2MWg4di0xaC04em0wIDJ2MWg2di0xaC02em0wIDJ2MWg4di0xaC04em0wIDJ2MWg2di0xaC02eiIgLz4KPC9zdmc+), none;
-    border: 1px solid #ccc;
+    filter: var(--icon-filter);
+    border-color: #ccc; /* Fallback value */
+    border-color: var(--icon-highlight);
+    border-width: 1px;
+    border-style: solid;
     border-radius: 2px;
 }
 .select-message:hover div {
-    background-color: #ccc;
+    background-color: #ccc; /* Fallback value */
+    background-color: var(--icon-highlight);
     cursor: pointer;
 }
 /* Message tables - these MUST NOT be combined together because otherwise
@@ -415,7 +562,6 @@ th.stats-col-graph:hover {
 .debug-message {
     display: table;
 }
-/* Metadata */
 .metadata {
     width: 100%;
     border-spacing: 0.2em;
@@ -435,8 +581,22 @@ th.stats-col-graph:hover {
 #total-stats tr:hover, #tag-stats tr:hover {
     cursor: default;
 }
+/* Target highlight */
+@keyframes highlight {
+    0% {
+        background: var(--primary-color)
+    }
+    100% {
+        background: var(--target-color);
+    }
+}
+:target {
+    background: var(--target-color);
+    transition: background 0.3s;
+    animation: highlight 4s;
+}
 </style>
-<style media="print" type="text/css">
+<style media="print">
 body {
     background: white !important;
     padding: 0;
@@ -476,7 +636,7 @@ a:link, a:visited {
     background: #ddd !important;
 }
 </style>
-<style media="all" type="text/css">
+<style media="all">
 #javascript-disabled {
     width: 600px;
     margin: 100px auto 0 auto;
@@ -499,7 +659,7 @@ a:link, a:visited {
     font-style: italic;
 }
 </style>
-<style media="all" type="text/css">
+<style media="all">
 .doc > * {
     margin: 0.7em 1em 0.1em 1em;
     padding: 0;
@@ -511,14 +671,12 @@ a:link, a:visited {
     margin-top: 0.1em;
 }
 .doc table {
-    border: 1px solid #ccc;
     background: transparent;
     border-collapse: collapse;
     empty-cells: show;
     font-size: 0.9em;
 }
 .doc table th, .doc table td {
-    border: 1px solid #ccc;
     background: transparent;
     padding: 0.1em 0.3em;
     height: 1.2em;
@@ -528,24 +686,32 @@ a:link, a:visited {
     letter-spacing: 0.1em;
 }
 .doc pre {
+    border-radius: 2px;
     font-size: 1.1em;
     letter-spacing: 0.05em;
-    background: #f4f4f4;
+    background: #eee; /* Fallback value */
+    background: var(--highlight-color);
 }
 .doc code {
+    border-radius: 2px;
     padding: 0 0.2em;
     letter-spacing: 0.05em;
-    background: #eee;
+    background: #eee; /* Fallback value */
+    background: var(--highlight-color);
 }
 .doc li {
     list-style-position: inside;
     list-style-type: square;
 }
-.doc img {
-    border: 1px solid #ccc;
+.doc img, .doc table, .doc table th, .doc table td {
+    border-width: 1px;
+    border-style: solid;
+    border-color: #ccc; /* Fallback value */
+    border-color: var(--secondary-color);
 }
 .doc hr {
-    background: #ccc;
+    background: #ccc; /* Fallback value */
+    background: var(--secondary-color);
     height: 1px;
     border: 0;
 }
@@ -556,7 +722,13 @@ function toggleSuite(suiteId) {
     toggleElement(suiteId, ['keyword', 'suite', 'test']);
 }
 function toggleTest(testId) {
-    toggleElement(testId, ['keyword']);
+    var test = window.testdata.findLoaded(testId);
+    var autoExpand = test.status == "FAIL" || test.status == "SKIP";
+    var closed = $('#' + testId).children('.element-header').hasClass('closed');
+    if (autoExpand && closed)
+        expandFailed(test);
+    else
+        toggleElement(testId, ['keyword']);
 }
 function toggleKeyword(kwId) {
     toggleElement(kwId, ['keyword']);
@@ -567,7 +739,8 @@ function toggleElement(elementId, childrenNames) {
     children.toggle(100, '', function () {
         element.children('.element-header').toggleClass('closed');
     });
-    populateChildren(elementId, children, childrenNames);
+    if (childrenNames)
+        populateChildren(elementId, children, childrenNames);
 }
 function populateChildren(elementId, childElement, childrenNames) {
     if (!childElement.hasClass('populated')) {
@@ -620,7 +793,7 @@ function loadAndExpandElementIds(ids) {
     }
 }
 function expandFailed(element) {
-    if (element.status == "FAIL") {
+    if (element.status == "FAIL" || (element.type == "test" && element.status == "SKIP")) {
         window.elementsToExpand = [element];
         window.expandDecider = function (e) {
             return e.status == "FAIL";
@@ -844,7 +1017,6 @@ window.model = (function () {
         suite.populateSuites = createIterablePopulator('Suite');
         suite.childrenNames = ['keyword', 'suite', 'test'];
         suite.callWhenChildrenReady = function (callable) { callable(); };
-        suite.message = data.message;
         suite.children = function () {
             return suite.keywords().concat(suite.tests()).concat(suite.suites());
         };
@@ -935,6 +1107,7 @@ window.model = (function () {
             name: data.name,
             doc: data.doc,
             status: data.status,
+            message: data.message,
             times: data.times,
             id: data.parent ? data.parent.id + '-' + data.id : data.id
         };
@@ -955,7 +1128,6 @@ window.model = (function () {
                 return test.keywords();
         };
         test.tags = data.tags;
-        test.message = data.message;
         test.matchesTagPattern = function (pattern) {
             return containsTagPattern(test.tags, pattern);
         };
@@ -971,7 +1143,7 @@ window.model = (function () {
         kw.type = data.type;
         kw.template = 'keywordTemplate';
         kw.arguments = data.args;
-        kw.assign = data.assign + (data.assign ? ' =' : '');
+        kw.assign = data.assign;
         kw.tags = data.tags;
         kw.timeout = data.timeout;
         kw.populateKeywords = createIterablePopulator('Keyword');
@@ -1082,58 +1254,48 @@ window.stats = (function () {
             });
     }
     function calculatePercents(total, passed, failed, skipped) {
-        if (total == 0) {
+        if (total == 0)
             return [0.0, 0.0, 0.0];
-        }
         var pass = 100.0 * passed / total;
         var skip = 100.0 * skipped / total;
         var fail = 100.0 * failed / total;
         if (pass > 0 && pass < 0.1)
-            pass = 0.1
+            pass = 0.1;
         if (fail > 0 && fail < 0.1)
-            fail = 0.1
+            fail = 0.1;
         if (skip > 0 && skip < 0.1)
-            skip = 0.1
+            skip = 0.1;
         if (pass > 99.95 && pass < 100)
-            pass = 99.9
+            pass = 99.9;
         if (fail > 99.95 && fail < 100)
-            fail = 99.9
+            fail = 99.9;
         if (skip > 99.95 && skip < 100)
-            skip = 99.9
-        return [Math.round(pass*10)/10, Math.round(skip*10)/10, Math.round(fail*10)/10];
+            skip = 99.9;
+        return [round1(pass), round1(skip), round1(fail)];
     }
     function calculateWidths(num1, num2, num3) {
         if (num1 + num2 + num3 === 0)
             return [0.0, 0.0, 0.0];
         // Make small percentages better visible
         if (num1 > 0 && num1 < 1)
-            num1 = 1
+            num1 = 1.0;
         if (num2 > 0 && num2 < 1)
-            num2 = 1
+            num2 = 1.0;
         if (num3 > 0 && num3 < 1)
-            num3 = 1
+            num3 = 1.0;
         // Handle situation where some are rounded up
         while (num1 + num2 + num3 > 100) {
-            if (num1 > num2 && num1 > num3)
-                num1 -= 0.1;
-            else if (num2 > num1 && num2 > num3)
-                num2 -= 0.1;
-            else if (num3 > num1 && num3 > num2)
-                num3 -= 0.1;
-            else if (num1 > num3 && num1 == num2) {
-                num1 -= 0.1;
-                num2 -= 0.1;
-            }
-            else if (num1 > num2 && num1 == num3) {
-                num1 -= 0.1;
-                num3 -= 0.1;
-            }
-            else if (num2 > num1 && num2 == num3) {
-                num2 -= 0.1;
-                num3 -= 0.1;
-            }
+            if (num1 >= num2 && num1 >= num3)
+                num1 = round1(num1 - 0.1);
+            else if (num2 >= num1 && num2 >= num3)
+                num2 = round1(num2 - 0.1);
+            else
+                num3 = round1(num3 - 0.1);
         }
-        return [Math.ceil(num1*10)/10, Math.ceil(num2*10)/10, Math.ceil(num3*10)/10];
+        return [num1, num2, num3];
+    }
+    function round1(num) {
+        return Math.round(num*10) / 10;
     }
     return {
         Statistics: Statistics
@@ -1350,8 +1512,9 @@ window.testdata = function () {
     var _statistics = null;
     var LEVELS = ['TRACE', 'DEBUG', 'INFO', 'WARN', 'ERROR', 'FAIL', 'SKIP'];
     var STATUSES = ['FAIL', 'PASS', 'SKIP', 'NOT RUN'];
-    var KEYWORD_TYPES = ['KEYWORD', 'SETUP', 'TEARDOWN', 'FOR', 'VAR', 'IF', 'ELSE IF', 'ELSE'];
-    var MESSAGE_TYPE = 8;
+    var KEYWORD_TYPES = ['KEYWORD', 'SETUP', 'TEARDOWN', 'FOR', 'ITERATION', 'IF',
+                         'ELSE IF', 'ELSE', 'RETURN', 'VAR', 'TRY', 'EXCEPT', 'FINALLY',
+                         'WHILE', 'GROUP', 'CONTINUE', 'BREAK', 'ERROR'];
     function addElement(elem) {
         if (!elem.id)
             elem.id = uniqueId();
@@ -1372,10 +1535,10 @@ window.testdata = function () {
                 elapsed];
     }
     function createMessage(element, strings) {
-        return model.Message(LEVELS[element[2]],
-                             util.timestamp(element[1]),
-                             strings.get(element[3]),
-                             strings.get(element[4]));
+        return model.Message(LEVELS[element[1]],
+                             util.timestamp(element[0]),
+                             strings.get(element[2]),
+                             strings.get(element[3]));
     }
     function parseStatus(stats) {
         return STATUSES[stats[0]];
@@ -1386,7 +1549,7 @@ window.testdata = function () {
         };
     }
     function createBodyItem(parent, element, strings, index) {
-        if (element[0] == MESSAGE_TYPE)
+        if (element.length < 5)
             return createMessage(element, strings);
         var messages = util.filter(parent.children(), function (child) {
             return child.type == 'message';
@@ -1394,6 +1557,7 @@ window.testdata = function () {
         return createKeyword(parent, element, strings, index - messages.length);
     }
     function createKeyword(parent, element, strings, index) {
+        var status = element[8];
         var kw = model.Keyword({
             parent: parent,
             type: KEYWORD_TYPES[element[0]],
@@ -1409,7 +1573,12 @@ window.testdata = function () {
                 this.doc = function () { return doc; };
                 return doc;
             },
-            status: parseStatus(element[8], strings),
+            status: parseStatus(status),
+            message: function () {
+                var msg = status.length == 4 ? strings.get(status[3]) : '';
+                this.message = function () { return msg; };
+                return msg;
+            },
             times: model.Times(times(element[8])),
             isChildrenLoaded: typeof(element[9]) !== 'number'
         });
@@ -1620,6 +1789,20 @@ window.testdata = function () {
 }();
 </script>
 <script type="text/javascript">
+const lightModeIcon = `
+<svg class="light-mode-icon" xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 24 24"
+    viewBox="0 0 24 24" fill="var(--text-color)">
+    <rect fill="none" height="24" width="24" />
+    <path
+        d="M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0 c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2 c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1 C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06 c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41 l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41 c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36 c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z" />
+</svg>`
+const darkModeIcon = `
+<svg class="dark-mode-icon" xmlns="http://www.w3.org/2000/svg" enable-background="new 0 0 24 24"
+    viewBox="0 0 24 24" fill="var(--text-color)">
+    <rect fill="none" height="24" width="24" />
+    <path
+        d="M11.01,3.05C6.51,3.54,3,7.36,3,12c0,4.97,4.03,9,9,9c4.63,0,8.45-3.5,8.95-8c0.09-0.79-0.78-1.42-1.54-0.95 c-0.84,0.54-1.84,0.85-2.91,0.85c-2.98,0-5.4-2.42-5.4-5.4c0-1.06,0.31-2.06,0.84-2.89C12.39,3.94,11.9,2.98,11.01,3.05z" />
+</svg>`
 function removeJavaScriptDisabledWarning() {
     // Not using jQuery here for maximum speed
     document.getElementById('javascript-disabled').style.display = 'none';
@@ -1655,6 +1838,10 @@ function setTitle(suiteName, type) {
 function addHeader() {
     var generated = util.timestamp(window.output.generated);
     $.tmpl('<h1>${title}</h1>' +
+           '<button id=theme-toggle>' +
+             lightModeIcon +
+             darkModeIcon +
+           '</button>' +
            '<div id="generated">' +
              '<span>Generated<br>${generated}</span><br>' +
              '<span id="generated-ago">${ago} ago</span>' +
@@ -1666,6 +1853,7 @@ function addHeader() {
         ago: util.createGeneratedAgoString(generated),
         title: document.title
     }).appendTo($('#header'));
+    document.getElementById('theme-toggle')?.addEventListener('click', theme.onClick);
 }
 function addReportOrLogLink(myType) {
     var url;
@@ -1694,7 +1882,7 @@ function addStatistics() {
         '<th class="stats-col-elapsed">Elapsed</th>' +
         '<th class="stats-col-graph">Pass / Fail / Skip</th>';
     var statTable =
-        '<h2>{Test} Statistics</h2>' +
+        '<h2>Statistics</h2>' +
         '<table class="statistics" id="total-stats"><thead><tr>' +
         '<th class="stats-col-name">Total Statistics</th>' + statHeaders +
         '</tr></thead></table>' +
@@ -1704,7 +1892,7 @@ function addStatistics() {
         '<table class="statistics" id="suite-stats"><thead><tr>' +
         '<th class="stats-col-name">Statistics by Suite</th>' + statHeaders +
         '</tr></thead></table>';
-    $(testOrTask(statTable)).appendTo('#statistics-container');
+    $(statTable).appendTo('#statistics-container');
     util.map(['total', 'tag', 'suite'], addStatTable);
     addTooltipsToElapsedTimes();
     enableStatisticsSorter();
@@ -1794,30 +1982,116 @@ function stopPropagation(event) {
     if (event.stopPropagation)
         event.stopPropagation();
 }
+const theme = function () {
+    const storageKey = 'theme-preference';
+    const urlParams = new URLSearchParams(window.location.search);
+    var storage;
+    var theme;
+    function init(givenStorage) {
+        storage = givenStorage;
+        theme = { value: getPreference() };
+        document.body.setAttribute('data-theme', theme.value);
+        reflectPreference();
+        window.matchMedia('(prefers-color-scheme: dark)')
+            .addEventListener('change', ({matches:isDark}) => {
+                theme.value = isDark ? 'dark' : 'light';
+                setPreference();
+            });
+        window.addEventListener('storage', ({key, newValue}) => {
+            if (key === storage.fullKey(storageKey)) {
+                theme.value = newValue === 'dark' ? 'dark' : 'light';
+                setPreference();
+            }
+        });
+    }
+    function getPreference() {
+        if (urlParams.has('theme')) {
+            var urlTheme = urlParams.get('theme') === 'dark' ? 'dark' : 'light';
+            storage.set(storageKey, urlTheme);
+            urlParams.delete('theme');
+            return urlTheme;
+        }
+        if (storage.get(storageKey))
+            return storage.get(storageKey) === 'dark' ? 'dark' : 'light';
+        return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+    function setPreference() {
+        storage.set(storageKey, theme.value);
+        reflectPreference();
+    }
+    function reflectPreference() {
+        document.body.setAttribute('data-theme', theme.value);
+        document.querySelector('#theme-toggle')?.setAttribute('aria-label', theme.value);
+        const event = new Event('theme-change', {value: theme.value});
+        document.dispatchEvent(event);
+    }
+    function onClick() {
+        theme.value = theme.value === 'light' ? 'dark' : 'light';
+        document.body.setAttribute('theme-toggled', "");
+        setPreference();
+    }
+    return {init: init, getPreference: getPreference, setPreference: setPreference,
+        reflectPreference: reflectPreference, onClick: onClick};
+}();
+</script>
+<script type="text/javascript">
+storage = function () {
+    var prefix = 'robot-framework-';
+    var storage;
+    function init(user) {
+        if (user)
+            prefix += user + '-';
+        storage = getStorage();
+    }
+    function getStorage() {
+        // Use localStorage if it's accessible, normal object otherwise.
+        // Inspired by https://stackoverflow.com/questions/11214404
+        try {
+            localStorage.setItem(prefix, prefix);
+            localStorage.removeItem(prefix);
+            return localStorage;
+        } catch (exception) {
+            return {};
+        }
+    }
+    function get(key, defaultValue) {
+        var value = storage[fullKey(key)];
+        if (typeof value === 'undefined')
+            return defaultValue;
+        return value;
+    }
+    function set(key, value) {
+        storage[fullKey(key)] = value;
+    }
+    function fullKey(key) {
+        return prefix + key;
+    }
+    return {init: init, get: get, set: set, fullKey: fullKey};
+}();
 </script>
 <script type="text/javascript">
 window.output = {};
 </script>
 <script type="text/javascript">
-window.output["suite"] = [1,2,3,0,[],[1,0,27224],[],[[4,0,0,[5],[1,371,26836],[[0,6,7,0,0,0,0,0,[1,373,8084],[[0,8,9,0,10,11,0,0,[1,373,5803],[[8,374,2,12]]],[0,13,9,0,14,0,0,0,[1,6177,278],[]],[0,15,16,0,17,18,0,0,[1,6455,2001],[[8,8456,2,19]]]]],[0,20,7,0,0,0,0,0,[1,8457,47],[[0,21,9,0,22,23,0,0,[1,8459,45],[]]]],[0,24,7,0,0,0,0,0,[1,8505,25],[[0,25,9,0,26,27,28,0,[1,8505,23],[[8,8528,2,29]]],[0,30,16,0,31,32,0,0,[1,8528,2],[]]]],[0,33,7,0,0,0,0,0,[1,8530,214],[[0,34,9,0,35,36,0,0,[1,8531,197],[[8,8531,2,37]]],[0,25,9,0,26,38,39,0,[1,8728,15],[[8,8743,2,40]]],[0,30,16,0,31,41,0,0,[1,8743,1],[]]]],[0,42,7,0,0,0,0,0,[1,8744,91],[[0,43,9,0,44,45,0,0,[1,8745,72],[[8,8745,2,46]]],[0,25,9,0,26,47,48,0,[1,8817,17],[[8,8833,2,49]]],[0,30,16,0,31,50,0,0,[1,8834,0],[]]]],[0,51,7,0,0,0,0,0,[1,8835,122],[[0,34,9,0,35,52,0,0,[1,8836,106],[[8,8836,2,53]]],[0,25,9,0,26,54,55,0,[1,8942,14],[[8,8956,2,56]]],[0,30,16,0,31,57,0,0,[1,8956,1],[]]]],[0,58,7,0,0,0,0,0,[1,8957,151],[[0,34,9,0,35,59,0,0,[1,8958,134],[[8,8959,2,60]]],[0,25,9,0,26,61,62,0,[1,9092,15],[[8,9107,2,63]]],[0,30,16,0,31,64,0,0,[1,9107,1],[]]]],[0,65,7,0,0,0,0,0,[1,9108,131],[[0,34,9,0,35,66,0,0,[1,9109,117],[[8,9109,2,67]]],[0,25,9,0,26,68,69,0,[1,9226,12],[[8,9238,2,70]]],[0,30,16,0,31,71,0,0,[1,9238,1],[]]]],[0,72,7,0,0,0,0,0,[1,9239,89],[[0,73,74,0,75,76,0,0,[1,9244,84],[[0,77,9,0,78,79,0,0,[1,9245,32],[]],[0,73,9,0,80,81,0,0,[1,9277,50],[[8,9278,2,82]]]]]]],[0,83,7,0,0,0,0,0,[1,9328,117],[[0,77,9,0,78,84,0,0,[1,9329,34],[]],[0,73,74,0,75,84,0,0,[1,9367,77],[[0,77,9,0,78,79,0,0,[1,9368,18],[]],[0,73,9,0,80,81,0,0,[1,9386,58],[[8,9387,2,85]]]]]]],[0,86,7,0,0,0,0,0,[1,9445,44],[[0,21,9,0,22,87,0,0,[1,9446,42],[]]]],[0,88,9,0,89,0,0,0,[1,9490,1234],[]],[0,20,7,0,0,0,0,0,[1,10725,36],[[0,21,9,0,22,23,0,0,[1,10726,34],[]]]],[0,24,7,0,0,0,0,0,[1,10761,25],[[0,25,9,0,26,27,28,0,[1,10762,22],[[8,10784,2,29]]],[0,30,16,0,31,32,0,0,[1,10785,1],[]]]],[0,90,7,0,0,0,0,0,[1,10787,125],[[0,34,9,0,35,91,0,0,[1,10787,109],[[8,10788,2,92]]],[0,25,9,0,26,27,28,0,[1,10897,13],[[8,10910,2,93]]],[0,30,16,0,31,94,0,0,[1,10910,1],[]]]],[0,42,7,0,0,0,0,0,[1,10912,107],[[0,43,9,0,44,45,0,0,[1,10913,87],[[8,10913,2,46]]],[0,25,9,0,26,47,48,0,[1,11001,17],[[8,11018,2,49]]],[0,30,16,0,31,50,0,0,[1,11018,1],[]]]],[0,51,7,0,0,0,0,0,[1,11019,139],[[0,34,9,0,35,52,0,0,[1,11020,121],[[8,11021,2,53]]],[0,25,9,0,26,54,55,0,[1,11141,16],[[8,11157,2,56]]],[0,30,16,0,31,57,0,0,[1,11157,1],[]]]],[0,58,7,0,0,0,0,0,[1,11159,152],[[0,34,9,0,35,59,0,0,[1,11160,134],[[8,11160,2,60]]],[0,25,9,0,26,61,62,0,[1,11294,16],[[8,11310,2,63]]],[0,30,16,0,31,64,0,0,[1,11310,1],[]]]],[0,65,7,0,0,0,0,0,[1,11311,153],[[0,34,9,0,35,66,0,0,[1,11312,138],[[8,11313,2,67]]],[0,25,9,0,26,68,69,0,[1,11450,12],[[8,11462,2,70]]],[0,30,16,0,31,71,0,0,[1,11463,0],[]]]],[0,72,7,0,0,0,0,0,[1,11464,94],[[0,73,74,0,75,76,0,0,[1,11469,89],[[0,77,9,0,78,79,0,0,[1,11470,22],[]],[0,73,9,0,80,81,0,0,[1,11493,64],[[8,11493,2,82]]]]]]],[0,83,7,0,0,0,0,0,[1,11559,110],[[0,77,9,0,78,84,0,0,[1,11559,28],[]],[0,73,74,0,75,84,0,0,[1,11591,78],[[0,77,9,0,78,79,0,0,[1,11592,18],[]],[0,73,9,0,80,81,0,0,[1,11610,59],[[8,11610,2,85]]]]]]],[0,95,7,0,0,0,0,0,[1,11670,43],[[0,21,9,0,22,96,0,0,[1,11671,41],[]]]],[0,88,9,0,89,0,0,0,[1,11713,1293],[]],[0,20,7,0,0,0,0,0,[1,13007,35],[[0,21,9,0,22,23,0,0,[1,13007,35],[]]]],[0,24,7,0,0,0,0,0,[1,13042,25],[[0,25,9,0,26,27,28,0,[1,13043,21],[[8,13064,2,29]]],[0,30,16,0,31,32,0,0,[1,13065,2],[]]]],[0,90,7,0,0,0,0,0,[1,13068,137],[[0,34,9,0,35,91,0,0,[1,13070,119],[[8,13070,2,92]]],[0,25,9,0,26,27,28,0,[1,13189,15],[[8,13203,2,93]]],[0,30,16,0,31,94,0,0,[1,13204,0],[]]]],[0,33,7,0,0,0,0,0,[1,13205,150],[[0,34,9,0,35,36,0,0,[1,13205,132],[[8,13206,2,37]]],[0,25,9,0,26,38,39,0,[1,13337,17],[[8,13354,2,40]]],[0,30,16,0,31,41,0,0,[1,13354,1],[]]]],[0,51,7,0,0,0,0,0,[1,13355,124],[[0,34,9,0,35,52,0,0,[1,13356,107],[[8,13357,2,53]]],[0,25,9,0,26,54,55,0,[1,13463,15],[[8,13478,2,56]]],[0,30,16,0,31,57,0,0,[1,13478,1],[]]]],[0,58,7,0,0,0,0,0,[1,13479,149],[[0,34,9,0,35,59,0,0,[1,13480,133],[[8,13480,2,60]]],[0,25,9,0,26,61,62,0,[1,13613,14],[[8,13627,2,63]]],[0,30,16,0,31,64,0,0,[1,13627,0],[]]]],[0,65,7,0,0,0,0,0,[1,13628,141],[[0,34,9,0,35,66,0,0,[1,13629,126],[[8,13629,2,67]]],[0,25,9,0,26,68,69,0,[1,13755,13],[[8,13768,2,70]]],[0,30,16,0,31,71,0,0,[1,13769,0],[]]]],[0,72,7,0,0,0,0,0,[1,13770,90],[[0,73,74,0,75,76,0,0,[1,13775,84],[[0,77,9,0,78,79,0,0,[1,13776,21],[]],[0,73,9,0,80,81,0,0,[1,13797,62],[[8,13798,2,82]]]]]]],[0,83,7,0,0,0,0,0,[1,13860,129],[[0,77,9,0,78,84,0,0,[1,13862,42],[]],[0,73,74,0,75,84,0,0,[1,13908,80],[[0,77,9,0,78,79,0,0,[1,13909,18],[]],[0,73,9,0,80,81,0,0,[1,13927,61],[[8,13928,2,85]]]]]]],[0,97,7,0,0,0,0,0,[1,13989,35],[[0,21,9,0,22,98,0,0,[1,13989,34],[]]]],[0,88,9,0,89,0,0,0,[1,14024,1234],[]],[0,20,7,0,0,0,0,0,[1,15258,37],[[0,21,9,0,22,23,0,0,[1,15259,35],[]]]],[0,24,7,0,0,0,0,0,[1,15295,27],[[0,25,9,0,26,27,28,0,[1,15296,23],[[8,15318,2,29]]],[0,30,16,0,31,32,0,0,[1,15319,2],[]]]],[0,90,7,0,0,0,0,0,[1,15322,137],[[0,34,9,0,35,91,0,0,[1,15324,120],[[8,15324,2,92]]],[0,25,9,0,26,27,28,0,[1,15444,14],[[8,15458,2,93]]],[0,30,16,0,31,94,0,0,[1,15459,0],[]]]],[0,33,7,0,0,0,0,0,[1,15460,148],[[0,34,9,0,35,36,0,0,[1,15460,131],[[8,15461,2,37]]],[0,25,9,0,26,38,39,0,[1,15592,14],[[8,15606,2,40]]],[0,30,16,0,31,41,0,0,[1,15607,0],[]]]],[0,42,7,0,0,0,0,0,[1,15608,92],[[0,43,9,0,44,45,0,0,[1,15609,75],[[8,15609,2,46]]],[0,25,9,0,26,47,48,0,[1,15684,15],[[8,15699,2,49]]],[0,30,16,0,31,50,0,0,[1,15699,1],[]]]],[0,58,7,0,0,0,0,0,[1,15700,140],[[0,34,9,0,35,59,0,0,[1,15702,124],[[8,15702,2,60]]],[0,25,9,0,26,61,62,0,[1,15826,13],[[8,15839,2,63]]],[0,30,16,0,31,64,0,0,[1,15839,1],[]]]],[0,65,7,0,0,0,0,0,[1,15840,145],[[0,34,9,0,35,66,0,0,[1,15841,129],[[8,15841,2,67]]],[0,25,9,0,26,68,69,0,[1,15970,14],[[8,15984,2,70]]],[0,30,16,0,31,71,0,0,[1,15984,1],[]]]],[0,72,7,0,0,0,0,0,[1,15986,88],[[0,73,74,0,75,76,0,0,[1,15990,84],[[0,77,9,0,78,79,0,0,[1,15992,19],[]],[0,73,9,0,80,81,0,0,[1,16012,62],[[8,16012,2,82]]]]]]],[0,83,7,0,0,0,0,0,[1,16075,119],[[0,77,9,0,78,84,0,0,[1,16076,36],[]],[0,73,74,0,75,84,0,0,[1,16117,77],[[0,77,9,0,78,79,0,0,[1,16118,18],[]],[0,73,9,0,80,81,0,0,[1,16136,58],[[8,16136,2,85]]]]]]],[0,99,7,0,0,0,0,0,[1,16196,38],[[0,21,9,0,22,100,0,0,[1,16197,37],[]]]],[0,88,9,0,89,0,0,0,[1,16234,1225],[]],[0,20,7,0,0,0,0,0,[1,17459,34],[[0,21,9,0,22,23,0,0,[1,17461,31],[]]]],[0,24,7,0,0,0,0,0,[1,17493,22],[[0,25,9,0,26,27,28,0,[1,17494,19],[[8,17513,2,29]]],[0,30,16,0,31,32,0,0,[1,17513,2],[]]]],[0,90,7,0,0,0,0,0,[1,17515,123],[[0,34,9,0,35,91,0,0,[1,17516,107],[[8,17517,2,92]]],[0,25,9,0,26,27,28,0,[1,17624,13],[[8,17637,2,93]]],[0,30,16,0,31,94,0,0,[1,17637,0],[]]]],[0,33,7,0,0,0,0,0,[1,17638,139],[[0,34,9,0,35,36,0,0,[1,17638,122],[[8,17639,2,37]]],[0,25,9,0,26,38,39,0,[1,17760,15],[[8,17775,2,40]]],[0,30,16,0,31,41,0,0,[1,17776,0],[]]]],[0,42,7,0,0,0,0,0,[1,17779,94],[[0,43,9,0,44,45,0,0,[1,17780,75],[[8,17781,2,46]]],[0,25,9,0,26,47,48,0,[1,17855,17],[[8,17871,2,49]]],[0,30,16,0,31,50,0,0,[1,17872,0],[]]]],[0,51,7,0,0,0,0,0,[1,17873,137],[[0,34,9,0,35,52,0,0,[1,17874,119],[[8,17874,2,53]]],[0,25,9,0,26,54,55,0,[1,17994,15],[[8,18009,2,56]]],[0,30,16,0,31,57,0,0,[1,18009,1],[]]]],[0,65,7,0,0,0,0,0,[1,18010,138],[[0,34,9,0,35,66,0,0,[1,18011,122],[[8,18012,2,67]]],[0,25,9,0,26,68,69,0,[1,18133,14],[[8,18146,2,70]]],[0,30,16,0,31,71,0,0,[1,18147,1],[]]]],[0,72,7,0,0,0,0,0,[1,18148,96],[[0,73,74,0,75,76,0,0,[1,18153,90],[[0,77,9,0,78,79,0,0,[1,18154,21],[]],[0,73,9,0,80,81,0,0,[1,18176,67],[[8,18176,2,82]]]]]]],[0,83,7,0,0,0,0,0,[1,18248,134],[[0,77,9,0,78,84,0,0,[1,18251,27],[]],[0,73,74,0,75,84,0,0,[1,18282,99],[[0,77,9,0,78,79,0,0,[1,18283,20],[]],[0,73,9,0,80,81,0,0,[1,18303,78],[[8,18304,2,85]]]]]]],[0,101,7,0,0,0,0,0,[1,18383,33],[[0,21,9,0,22,102,0,0,[1,18383,33],[]]]],[0,88,9,0,89,0,0,0,[1,18417,1231],[]],[0,20,7,0,0,0,0,0,[1,19649,32],[[0,21,9,0,22,23,0,0,[1,19650,30],[]]]],[0,24,7,0,0,0,0,0,[1,19681,24],[[0,25,9,0,26,27,28,0,[1,19682,20],[[8,19702,2,29]]],[0,30,16,0,31,32,0,0,[1,19703,1],[]]]],[0,90,7,0,0,0,0,0,[1,19705,136],[[0,34,9,0,35,91,0,0,[1,19705,120],[[8,19706,2,92]]],[0,25,9,0,26,27,28,0,[1,19826,13],[[8,19839,2,93]]],[0,30,16,0,31,94,0,0,[1,19839,2],[]]]],[0,33,7,0,0,0,0,0,[1,19842,144],[[0,34,9,0,35,36,0,0,[1,19842,128],[[8,19843,2,37]]],[0,25,9,0,26,38,39,0,[1,19970,15],[[8,19985,2,40]]],[0,30,16,0,31,41,0,0,[1,19985,1],[]]]],[0,42,7,0,0,0,0,0,[1,19986,97],[[0,43,9,0,44,45,0,0,[1,19987,79],[[8,19987,2,46]]],[0,25,9,0,26,47,48,0,[1,20067,15],[[8,20082,2,49]]],[0,30,16,0,31,50,0,0,[1,20082,1],[]]]],[0,51,7,0,0,0,0,0,[1,20084,162],[[0,34,9,0,35,52,0,0,[1,20085,144],[[8,20085,2,53]]],[0,25,9,0,26,54,55,0,[1,20229,16],[[8,20245,2,56]]],[0,30,16,0,31,57,0,0,[1,20245,1],[]]]],[0,58,7,0,0,0,0,0,[1,20247,315],[[0,34,9,0,35,59,0,0,[1,20248,296],[[8,20249,2,60]]],[0,25,9,0,26,61,62,0,[1,20544,17],[[8,20561,2,63]]],[0,30,16,0,31,64,0,0,[1,20561,1],[]]]],[0,72,7,0,0,0,0,0,[1,20562,91],[[0,73,74,0,75,76,0,0,[1,20567,86],[[0,77,9,0,78,79,0,0,[1,20568,20],[]],[0,73,9,0,80,81,0,0,[1,20588,65],[[8,20589,2,82]]]]]]],[0,83,7,0,0,0,0,0,[1,20654,125],[[0,77,9,0,78,84,0,0,[1,20655,42],[]],[0,73,74,0,75,84,0,0,[1,20701,78],[[0,77,9,0,78,79,0,0,[1,20702,18],[]],[0,73,9,0,80,81,0,0,[1,20720,58],[[8,20721,2,85]]]]]]],[0,103,7,0,0,0,0,0,[1,20779,41],[[0,21,9,0,22,104,0,0,[1,20780,40],[]]]],[0,88,9,0,89,0,0,0,[1,20820,1231],[]],[0,20,7,0,0,0,0,0,[1,22051,34],[[0,21,9,0,22,23,0,0,[1,22052,32],[]]]],[0,24,7,0,0,0,0,0,[1,22085,98],[[0,25,9,0,26,27,28,0,[1,22086,95],[[8,22181,2,29]]],[0,30,16,0,31,32,0,0,[1,22181,2],[]]]],[0,90,7,0,0,0,0,0,[1,22183,122],[[0,34,9,0,35,91,0,0,[1,22184,101],[[8,22184,2,92]]],[0,25,9,0,26,27,28,0,[1,22285,19],[[8,22304,2,93]]],[0,30,16,0,31,94,0,0,[1,22304,1],[]]]],[0,33,7,0,0,0,0,0,[1,22306,146],[[0,34,9,0,35,36,0,0,[1,22306,131],[[8,22306,2,37]]],[0,25,9,0,26,38,39,0,[1,22437,14],[[8,22450,2,40]]],[0,30,16,0,31,41,0,0,[1,22451,0],[]]]],[0,42,7,0,0,0,0,0,[1,22452,126],[[0,43,9,0,44,45,0,0,[1,22452,103],[[8,22453,2,46]]],[0,25,9,0,26,47,48,0,[1,22556,21],[[8,22577,2,49]]],[0,30,16,0,31,50,0,0,[1,22577,1],[]]]],[0,51,7,0,0,0,0,0,[1,22579,147],[[0,34,9,0,35,52,0,0,[1,22580,131],[[8,22581,2,53]]],[0,25,9,0,26,54,55,0,[1,22711,14],[[8,22725,2,56]]],[0,30,16,0,31,57,0,0,[1,22725,1],[]]]],[0,58,7,0,0,0,0,0,[1,22727,219],[[0,34,9,0,35,59,0,0,[1,22728,203],[[8,22728,2,60]]],[0,25,9,0,26,61,62,0,[1,22931,14],[[8,22945,2,63]]],[0,30,16,0,31,64,0,0,[1,22945,0],[]]]],[0,65,7,0,0,0,0,0,[1,22946,144],[[0,34,9,0,35,66,0,0,[1,22946,129],[[8,22947,2,67]]],[0,25,9,0,26,68,69,0,[1,23076,13],[[8,23089,2,70]]],[0,30,16,0,31,71,0,0,[1,23089,1],[]]]],[0,83,7,0,0,0,0,0,[1,23091,110],[[0,77,9,0,78,84,0,0,[1,23092,20],[]],[0,73,74,0,75,84,0,0,[1,23116,85],[[0,77,9,0,78,79,0,0,[1,23117,17],[]],[0,73,9,0,80,81,0,0,[1,23135,66],[[8,23135,2,85]]]]]]],[0,105,7,0,0,0,0,0,[1,23202,53],[[0,21,9,0,22,106,0,0,[1,23203,52],[]]]],[0,88,9,0,89,0,0,0,[1,23255,1327],[]],[0,20,7,0,0,0,0,0,[1,24583,33],[[0,21,9,0,22,23,0,0,[1,24585,30],[]]]],[0,24,7,0,0,0,0,0,[1,24616,19],[[0,25,9,0,26,27,28,0,[1,24617,16],[[8,24633,2,29]]],[0,30,16,0,31,32,0,0,[1,24633,2],[]]]],[0,90,7,0,0,0,0,0,[1,24635,135],[[0,34,9,0,35,91,0,0,[1,24636,118],[[8,24637,2,92]]],[0,25,9,0,26,27,28,0,[1,24755,14],[[8,24769,2,93]]],[0,30,16,0,31,94,0,0,[1,24769,0],[]]]],[0,33,7,0,0,0,0,0,[1,24770,145],[[0,34,9,0,35,36,0,0,[1,24770,128],[[8,24771,2,37]]],[0,25,9,0,26,38,39,0,[1,24898,16],[[8,24914,2,40]]],[0,30,16,0,31,41,0,0,[1,24914,1],[]]]],[0,42,7,0,0,0,0,0,[1,24916,96],[[0,43,9,0,44,45,0,0,[1,24916,81],[[8,24917,2,46]]],[0,25,9,0,26,47,48,0,[1,24997,14],[[8,25011,2,49]]],[0,30,16,0,31,50,0,0,[1,25011,1],[]]]],[0,51,7,0,0,0,0,0,[1,25013,140],[[0,34,9,0,35,52,0,0,[1,25014,119],[[8,25014,2,53]]],[0,25,9,0,26,54,55,0,[1,25133,18],[[8,25151,2,56]]],[0,30,16,0,31,57,0,0,[1,25151,2],[]]]],[0,58,7,0,0,0,0,0,[1,25155,149],[[0,34,9,0,35,59,0,0,[1,25155,130],[[8,25156,2,60]]],[0,25,9,0,26,61,62,0,[1,25286,17],[[8,25303,2,63]]],[0,30,16,0,31,64,0,0,[1,25303,1],[]]]],[0,65,7,0,0,0,0,0,[1,25304,125],[[0,34,9,0,35,66,0,0,[1,25305,111],[[8,25305,2,67]]],[0,25,9,0,26,68,69,0,[1,25416,12],[[8,25428,2,70]]],[0,30,16,0,31,71,0,0,[1,25429,0],[]]]],[0,72,7,0,0,0,0,0,[1,25430,82],[[0,73,74,0,75,76,0,0,[1,25434,78],[[0,77,9,0,78,79,0,0,[1,25435,18],[]],[0,73,9,0,80,81,0,0,[1,25453,59],[[8,25453,2,82]]]]]]],[0,83,7,0,0,0,0,0,[1,25513,128],[[0,77,9,0,78,84,0,0,[1,25514,42],[]],[0,73,74,0,75,84,0,0,[1,25560,81],[[0,77,9,0,78,79,0,0,[1,25561,18],[]],[0,73,9,0,80,81,0,0,[1,25580,60],[[8,25580,2,85]]]]]]],[0,107,7,0,0,0,0,0,[1,25642,34],[[0,21,9,0,22,108,0,0,[1,25643,33],[]]]],[0,88,9,0,89,0,0,0,[1,25677,1252],[]],[2,109,9,0,110,0,0,0,[1,26930,276],[]]]]],[],[1,1,0,0]];
+window.output["suite"] = [1,2,3,0,[],[1,0,50540],[[4,5,6,0,[],[1,20,7102],[],[[7,0,8,[],[1,3646,1270],[[0,9,10,0,0,11,0,0,[1,3647,159],[[0,12,13,0,14,15,0,0,[1,3648,158],[[0,16,17,0,18,19,0,0,[1,3649,157],[[3650,2,20]]]]]]],[0,21,10,0,0,0,0,0,[1,3807,1108],[[0,22,10,0,0,0,0,0,[1,3807,1108],[[0,12,13,0,14,23,0,0,[1,3808,1107],[[0,24,10,0,0,0,0,0,[0,3808,72],[[0,25,17,0,26,27,28,0,[1,3809,69],[[3809,2,29],[3878,2,30]]],[0,31,13,0,32,33,0,0,[0,3878,1],[[3879,5,34]]]]],[0,24,10,0,0,0,0,0,[0,4380,18],[[0,25,17,0,26,27,28,0,[1,4381,15],[[4383,2,29],[4395,2,30]]],[0,31,13,0,32,33,0,0,[0,4396,2],[[4398,5,34]]]]],[0,24,10,0,0,0,0,0,[1,4899,17],[[0,25,17,0,26,27,28,0,[1,4899,14],[[4900,2,29],[4912,2,35]]],[0,31,13,0,32,33,0,0,[1,4913,2],[]]]]]]]]]]]]],[[1,36,10,0,0,0,0,0,[1,233,3413],[[0,37,17,0,38,39,0,0,[1,233,3362],[[233,2,40]]],[0,41,17,0,42,0,0,0,[1,3595,28],[]],[0,43,17,0,44,45,0,0,[1,3623,22],[]]]],[2,46,10,0,0,0,0,0,[1,4917,2204],[[0,47,17,0,48,0,0,0,[1,4918,2203],[]]]]],[1,1,0,0]],[49,50,51,0,[],[1,7124,7749],[],[[52,0,53,[],[1,8805,3881],[[0,54,10,0,0,55,0,0,[1,8806,382],[[0,56,13,0,57,58,59,0,[1,8806,1],[[8807,2,60]]],[0,61,13,0,62,63,64,0,[1,8807,56],[[0,65,17,0,66,67,0,0,[1,8808,55],[]],[8863,2,68]]],[5,64,0,0,0,0,0,0,[1,8864,323],[[0,69,17,0,70,59,0,0,[1,8864,93],[]],[0,71,17,0,72,73,0,0,[1,8957,230],[[8958,2,74]]],[8,0,0,0,0,0,0,0,[1,9187,0],[]]]],[0,56,13,0,57,75,76,0,[3,9187,0],[]],[0,61,13,0,62,77,78,0,[3,9187,0],[]],[5,78,0,0,0,0,0,0,[3,9187,1],[[0,61,13,0,62,79,80,0,[3,9187,0],[]],[5,81,0,0,0,0,0,0,[3,9187,1],[[0,82,17,0,83,84,0,0,[3,9187,0],[]]]],[8,0,0,0,0,0,0,0,[3,9188,0],[]]]],[0,85,10,0,0,86,0,0,[3,9188,0],[]]]],[0,54,10,0,0,87,0,0,[1,9189,161],[[0,56,13,0,57,58,59,0,[1,9189,1],[[9190,2,88]]],[0,61,13,0,62,63,64,0,[1,9190,26],[[0,65,17,0,66,67,0,0,[1,9190,25],[]],[9216,2,68]]],[5,64,0,0,0,0,0,0,[1,9216,132],[[0,69,17,0,70,59,0,0,[1,9217,30],[]],[0,71,17,0,72,73,0,0,[1,9248,99],[[9248,2,89]]],[8,0,0,0,0,0,0,0,[1,9348,0],[]]]],[0,56,13,0,57,75,76,0,[3,9348,0],[]],[0,61,13,0,62,77,78,0,[3,9348,0],[]],[5,78,0,0,0,0,0,0,[3,9348,1],[[0,61,13,0,62,79,80,0,[3,9349,0],[]],[5,81,0,0,0,0,0,0,[3,9349,0],[[0,82,17,0,83,84,0,0,[3,9349,0],[]]]],[8,0,0,0,0,0,0,0,[3,9349,0],[]]]],[0,85,10,0,0,86,0,0,[3,9349,0],[]]]],[0,54,10,0,0,90,0,0,[1,9350,123],[[0,56,13,0,57,58,59,0,[1,9351,0],[[9351,2,91]]],[0,61,13,0,62,63,64,0,[1,9351,25],[[0,65,17,0,66,67,0,0,[1,9352,24],[]],[9376,2,68]]],[5,64,0,0,0,0,0,0,[1,9376,96],[[0,69,17,0,70,59,0,0,[1,9377,24],[]],[0,71,17,0,72,73,0,0,[1,9400,71],[[9401,2,92]]],[8,0,0,0,0,0,0,0,[1,9471,0],[]]]],[0,56,13,0,57,75,76,0,[3,9472,0],[]],[0,61,13,0,62,77,78,0,[3,9472,0],[]],[5,78,0,0,0,0,0,0,[3,9472,1],[[0,61,13,0,62,79,80,0,[3,9472,0],[]],[5,81,0,0,0,0,0,0,[3,9472,1],[[0,82,17,0,83,84,0,0,[3,9473,0],[]]]],[8,0,0,0,0,0,0,0,[3,9473,0],[]]]],[0,85,10,0,0,86,0,0,[3,9473,0],[]]]],[0,54,10,0,0,93,0,0,[1,9474,129],[[0,56,13,0,57,58,59,0,[1,9474,1],[[9475,2,94]]],[0,61,13,0,62,63,64,0,[1,9475,25],[[0,65,17,0,66,67,0,0,[1,9475,25],[]],[9500,2,68]]],[5,64,0,0,0,0,0,0,[1,9500,101],[[0,69,17,0,70,59,0,0,[1,9500,28],[]],[0,71,17,0,72,73,0,0,[1,9529,72],[[9529,2,95]]],[8,0,0,0,0,0,0,0,[1,9601,0],[]]]],[0,56,13,0,57,75,76,0,[3,9601,0],[]],[0,61,13,0,62,77,78,0,[3,9602,0],[]],[5,78,0,0,0,0,0,0,[3,9602,0],[[0,61,13,0,62,79,80,0,[3,9602,0],[]],[5,81,0,0,0,0,0,0,[3,9602,0],[[0,82,17,0,83,84,0,0,[3,9602,0],[]]]],[8,0,0,0,0,0,0,0,[3,9602,0],[]]]],[0,85,10,0,0,86,0,0,[3,9603,0],[]]]],[0,54,10,0,0,96,0,0,[1,9604,2946],[[0,56,13,0,57,58,59,0,[1,9604,1],[[9605,2,97]]],[0,61,13,0,62,63,64,0,[1,9605,2791],[[0,65,17,0,66,67,0,0,[0,9605,2791],[[12393,2,98],[12393,5,99]]],[12396,2,100]]],[5,64,0,0,0,0,0,0,[3,12396,1],[[0,69,17,0,70,59,0,0,[3,12396,0],[]],[0,71,17,0,72,73,0,0,[3,12397,0],[]],[8,0,0,0,0,0,0,0,[3,12397,0],[]]]],[0,56,13,0,57,75,76,0,[1,12397,1],[[12398,2,101]]],[0,61,13,0,62,77,78,0,[1,12398,39],[[0,65,17,0,66,102,0,0,[1,12398,38],[]],[12437,2,103]]],[5,78,0,0,0,0,0,0,[1,12437,112],[[0,61,13,0,62,79,80,0,[1,12437,111],[[0,104,17,0,105,84,0,0,[1,12438,110],[[12438,2,106]]],[12548,2,107]]],[5,81,0,0,0,0,0,0,[3,12548,1],[[0,82,17,0,83,84,0,0,[3,12549,0],[]]]],[8,0,0,0,0,0,0,0,[1,12549,0],[]]]],[0,85,10,0,0,86,0,0,[3,12550,0],[]]]],[0,9,10,0,0,11,0,0,[1,12551,99],[[0,12,13,0,14,15,0,0,[1,12551,99],[[0,16,17,0,18,19,0,0,[1,12552,98],[[12552,2,20]]]]]]],[0,108,10,0,0,0,0,0,[1,12651,33],[[0,43,17,0,44,109,0,0,[1,12651,33],[]]]]]]],[[1,36,10,0,0,0,0,0,[1,7126,1678],[[0,37,17,0,38,39,0,0,[1,7126,1613],[[7126,2,40]]],[0,41,17,0,42,0,0,0,[1,8740,39],[]],[0,43,17,0,44,45,0,0,[1,8779,24],[]]]],[2,46,10,0,0,0,0,0,[1,12687,2186],[[0,47,17,0,48,0,0,0,[1,12687,2186],[]]]]],[1,1,0,0]],[110,111,112,0,[],[1,14874,9147],[],[[113,0,114,[],[1,18324,3554],[[0,54,10,0,0,115,0,0,[1,18325,308],[[0,56,13,0,57,58,59,0,[1,18325,1],[[18326,2,60]]],[0,61,13,0,62,63,64,0,[1,18326,58],[[0,65,17,0,66,67,0,0,[1,18327,57],[]],[18383,2,68]]],[5,64,0,0,0,0,0,0,[1,18383,247],[[0,69,17,0,70,59,0,0,[1,18384,112],[]],[0,71,17,0,72,73,0,0,[1,18497,132],[[18498,2,116]]],[8,0,0,0,0,0,0,0,[1,18630,0],[]]]],[0,56,13,0,57,75,76,0,[3,18630,0],[]],[0,61,13,0,62,77,78,0,[3,18630,0],[]],[5,78,0,0,0,0,0,0,[3,18630,1],[[0,61,13,0,62,79,80,0,[3,18630,1],[]],[5,81,0,0,0,0,0,0,[3,18631,0],[[0,82,17,0,83,84,0,0,[3,18631,0],[]]]],[8,0,0,0,0,0,0,0,[3,18631,0],[]]]],[0,85,10,0,0,86,0,0,[3,18631,0],[]]]],[0,54,10,0,0,117,0,0,[1,18633,334],[[0,56,13,0,57,58,59,0,[1,18633,1],[[18634,2,88]]],[0,61,13,0,62,63,64,0,[1,18634,61],[[0,65,17,0,66,67,0,0,[1,18635,59],[]],[18696,2,68]]],[5,64,0,0,0,0,0,0,[1,18696,267],[[0,69,17,0,70,59,0,0,[1,18696,74],[]],[0,71,17,0,72,73,0,0,[1,18770,193],[[18770,2,118]]],[8,0,0,0,0,0,0,0,[1,18963,0],[]]]],[0,56,13,0,57,75,76,0,[3,18963,0],[]],[0,61,13,0,62,77,78,0,[3,18964,0],[]],[5,78,0,0,0,0,0,0,[3,18964,3],[[0,61,13,0,62,79,80,0,[3,18964,2],[]],[5,81,0,0,0,0,0,0,[3,18966,1],[[0,82,17,0,83,84,0,0,[3,18967,0],[]]]],[8,0,0,0,0,0,0,0,[3,18967,0],[]]]],[0,85,10,0,0,86,0,0,[3,18968,0],[]]]],[0,54,10,0,0,119,0,0,[1,18969,277],[[0,56,13,0,57,58,59,0,[1,18970,1],[[18971,2,91]]],[0,61,13,0,62,63,64,0,[1,18971,38],[[0,65,17,0,66,67,0,0,[1,18972,37],[]],[19008,2,68]]],[5,64,0,0,0,0,0,0,[1,19008,236],[[0,69,17,0,70,59,0,0,[1,19009,60],[]],[0,71,17,0,72,73,0,0,[1,19070,174],[[19070,2,120]]],[8,0,0,0,0,0,0,0,[1,19244,0],[]]]],[0,56,13,0,57,75,76,0,[3,19244,1],[]],[0,61,13,0,62,77,78,0,[3,19245,0],[]],[5,78,0,0,0,0,0,0,[3,19245,0],[[0,61,13,0,62,79,80,0,[3,19245,0],[]],[5,81,0,0,0,0,0,0,[3,19245,0],[[0,82,17,0,83,84,0,0,[3,19245,0],[]]]],[8,0,0,0,0,0,0,0,[3,19245,0],[]]]],[0,85,10,0,0,86,0,0,[3,19246,0],[]]]],[0,54,10,0,0,121,0,0,[1,19247,190],[[0,56,13,0,57,58,59,0,[1,19248,1],[[19249,2,94]]],[0,61,13,0,62,63,64,0,[1,19249,35],[[0,65,17,0,66,67,0,0,[1,19250,34],[]],[19284,2,68]]],[5,64,0,0,0,0,0,0,[1,19284,151],[[0,69,17,0,70,59,0,0,[1,19284,46],[]],[0,71,17,0,72,73,0,0,[1,19331,104],[[19331,2,122]]],[8,0,0,0,0,0,0,0,[1,19434,0],[]]]],[0,56,13,0,57,75,76,0,[3,19434,0],[]],[0,61,13,0,62,77,78,0,[3,19435,0],[]],[5,78,0,0,0,0,0,0,[3,19435,0],[[0,61,13,0,62,79,80,0,[3,19435,0],[]],[5,81,0,0,0,0,0,0,[3,19435,0],[[0,82,17,0,83,84,0,0,[3,19435,0],[]]]],[8,0,0,0,0,0,0,0,[3,19435,0],[]]]],[0,85,10,0,0,86,0,0,[3,19436,0],[]]]],[0,54,10,0,0,123,0,0,[1,19436,2441],[[0,56,13,0,57,58,59,0,[1,19436,1],[[19437,2,97]]],[0,61,13,0,62,63,64,0,[1,19437,2292],[[0,65,17,0,66,67,0,0,[0,19437,2292],[[21728,2,124],[21728,5,99]]],[21729,2,100]]],[5,64,0,0,0,0,0,0,[3,21729,1],[[0,69,17,0,70,59,0,0,[3,21729,0],[]],[0,71,17,0,72,73,0,0,[3,21730,0],[]],[8,0,0,0,0,0,0,0,[3,21730,0],[]]]],[0,56,13,0,57,75,76,0,[1,21730,1],[[21731,2,101]]],[0,61,13,0,62,77,78,0,[1,21731,38],[[0,65,17,0,66,102,0,0,[1,21732,36],[]],[21768,2,103]]],[5,78,0,0,0,0,0,0,[1,21769,108],[[0,61,13,0,62,79,80,0,[1,21769,106],[[0,104,17,0,105,84,0,0,[1,21770,105],[[21770,2,125]]],[21875,2,107]]],[5,81,0,0,0,0,0,0,[3,21875,1],[[0,82,17,0,83,84,0,0,[3,21876,0],[]]]],[8,0,0,0,0,0,0,0,[1,21876,1],[]]]],[0,85,10,0,0,86,0,0,[3,21877,0],[]]]]]]],[[1,36,10,0,0,0,0,0,[1,14876,3446],[[0,37,17,0,38,39,0,0,[1,14877,3381],[[14877,2,40]]],[0,41,17,0,42,0,0,0,[1,18259,42],[]],[0,43,17,0,44,45,0,0,[1,18301,22],[]]]],[2,46,10,0,0,0,0,0,[1,21880,2141],[[0,47,17,0,48,0,0,0,[1,21880,2141],[]]]]],[1,1,0,0]],[126,127,128,0,[],[1,24024,8355],[],[[129,0,130,[],[1,26087,4084],[[1,131,10,0,0,0,0,0,[1,26089,413],[[0,132,17,0,133,134,0,0,[1,26089,390],[[26089,2,135]]],[0,43,17,0,44,45,0,0,[1,26480,22],[]]]],[0,54,10,0,0,136,0,0,[1,26504,263],[[0,56,13,0,57,58,59,0,[1,26504,1],[[26505,2,60]]],[0,61,13,0,62,63,64,0,[1,26505,41],[[0,65,17,0,66,67,0,0,[1,26506,40],[]],[26546,2,68]]],[5,64,0,0,0,0,0,0,[1,26547,217],[[0,69,17,0,70,59,0,0,[1,26547,52],[]],[0,71,17,0,72,73,0,0,[1,26599,164],[[26601,2,137]]],[8,0,0,0,0,0,0,0,[1,26763,1],[]]]],[0,56,13,0,57,75,76,0,[3,26764,0],[]],[0,61,13,0,62,77,78,0,[3,26764,0],[]],[5,78,0,0,0,0,0,0,[3,26764,2],[[0,61,13,0,62,79,80,0,[3,26765,0],[]],[5,81,0,0,0,0,0,0,[3,26765,0],[[0,82,17,0,83,84,0,0,[3,26765,0],[]]]],[8,0,0,0,0,0,0,0,[3,26765,0],[]]]],[0,85,10,0,0,86,0,0,[3,26766,0],[]]]],[0,54,10,0,0,138,0,0,[1,26768,173],[[0,56,13,0,57,58,59,0,[1,26768,1],[[26769,2,88]]],[0,61,13,0,62,63,64,0,[1,26770,41],[[0,65,17,0,66,67,0,0,[1,26770,40],[]],[26811,2,68]]],[5,64,0,0,0,0,0,0,[1,26811,128],[[0,69,17,0,70,59,0,0,[1,26811,32],[]],[0,71,17,0,72,73,0,0,[1,26843,95],[[26843,2,139]]],[8,0,0,0,0,0,0,0,[1,26938,0],[]]]],[0,56,13,0,57,75,76,0,[3,26939,0],[]],[0,61,13,0,62,77,78,0,[3,26939,0],[]],[5,78,0,0,0,0,0,0,[3,26939,1],[[0,61,13,0,62,79,80,0,[3,26939,0],[]],[5,81,0,0,0,0,0,0,[3,26939,1],[[0,82,17,0,83,84,0,0,[3,26940,0],[]]]],[8,0,0,0,0,0,0,0,[3,26940,0],[]]]],[0,85,10,0,0,86,0,0,[3,26941,0],[]]]],[0,54,10,0,0,140,0,0,[1,26941,160],[[0,56,13,0,57,58,59,0,[1,26942,22],[[26964,2,94]]],[0,61,13,0,62,63,64,0,[1,26965,27],[[0,65,17,0,66,67,0,0,[1,26965,27],[]],[26992,2,68]]],[5,64,0,0,0,0,0,0,[1,26993,106],[[0,69,17,0,70,59,0,0,[1,26993,28],[]],[0,71,17,0,72,73,0,0,[1,27022,76],[[27022,2,141]]],[8,0,0,0,0,0,0,0,[1,27098,1],[]]]],[0,56,13,0,57,75,76,0,[3,27099,0],[]],[0,61,13,0,62,77,78,0,[3,27099,0],[]],[5,78,0,0,0,0,0,0,[3,27099,1],[[0,61,13,0,62,79,80,0,[3,27099,0],[]],[5,81,0,0,0,0,0,0,[3,27099,1],[[0,82,17,0,83,84,0,0,[3,27100,0],[]]]],[8,0,0,0,0,0,0,0,[3,27100,0],[]]]],[0,85,10,0,0,86,0,0,[3,27100,0],[]]]],[0,54,10,0,0,142,0,0,[1,27101,2963],[[0,56,13,0,57,58,59,0,[1,27101,1],[[27102,2,97]]],[0,61,13,0,62,63,64,0,[1,27102,2817],[[0,65,17,0,66,67,0,0,[0,27102,2816],[[29918,2,143],[29918,5,99]]],[29919,2,100]]],[5,64,0,0,0,0,0,0,[3,29920,0],[[0,69,17,0,70,59,0,0,[3,29920,0],[]],[0,71,17,0,72,73,0,0,[3,29920,0],[]],[8,0,0,0,0,0,0,0,[3,29920,0],[]]]],[0,56,13,0,57,75,76,0,[1,29921,0],[[29921,2,101]]],[0,61,13,0,62,77,78,0,[1,29921,31],[[0,65,17,0,66,102,0,0,[1,29922,29],[]],[29952,2,103]]],[5,78,0,0,0,0,0,0,[1,29952,111],[[0,61,13,0,62,79,80,0,[1,29952,110],[[0,104,17,0,105,84,0,0,[1,29953,108],[[29954,2,144]]],[30062,2,107]]],[5,81,0,0,0,0,0,0,[3,30062,0],[[0,82,17,0,83,84,0,0,[3,30062,0],[]]]],[8,0,0,0,0,0,0,0,[1,30062,1],[]]]],[0,85,10,0,0,86,0,0,[3,30063,0],[]]]],[0,9,10,0,0,11,0,0,[1,30064,89],[[0,12,13,0,14,15,0,0,[1,30065,88],[[0,16,17,0,18,19,0,0,[1,30065,88],[[30066,2,20]]]]]]],[0,22,10,0,0,0,0,0,[1,30154,17],[[0,12,13,0,14,23,0,0,[1,30154,17],[[0,24,10,0,0,0,0,0,[1,30155,15],[[0,25,17,0,26,27,28,0,[1,30155,14],[[30156,2,29],[30169,2,145]]],[0,31,13,0,32,33,0,0,[1,30169,1],[]]]]]]]]]]],[[1,36,10,0,0,0,0,0,[1,24026,2060],[[0,37,17,0,38,39,0,0,[1,24026,1939],[[24026,2,40]]],[0,41,17,0,42,0,0,0,[1,25967,77],[]],[0,43,17,0,44,45,0,0,[1,26044,43],[]]]],[2,46,10,0,0,0,0,0,[1,30173,2205],[[0,47,17,0,48,0,0,0,[1,30174,2203],[]]]]],[1,1,0,0]],[146,147,148,0,[],[1,32380,9717],[],[[149,0,150,[],[1,35340,4514],[[1,131,10,0,0,0,0,0,[1,35342,603],[[0,132,17,0,133,134,0,0,[1,35342,579],[[35343,2,135]]],[0,43,17,0,44,45,0,0,[1,35921,23],[]]]],[0,54,10,0,0,136,0,0,[1,35946,346],[[0,56,13,0,57,58,59,0,[1,35947,1],[[35948,2,60]]],[0,61,13,0,62,63,64,0,[1,35948,72],[[0,65,17,0,66,67,0,0,[1,35949,70],[]],[36020,2,68]]],[5,64,0,0,0,0,0,0,[1,36020,271],[[0,69,17,0,70,59,0,0,[1,36020,145],[]],[0,71,17,0,72,73,0,0,[1,36165,125],[[36166,2,137]]],[8,0,0,0,0,0,0,0,[1,36291,0],[]]]],[0,56,13,0,57,75,76,0,[3,36291,0],[]],[0,61,13,0,62,77,78,0,[3,36291,0],[]],[5,78,0,0,0,0,0,0,[3,36291,1],[[0,61,13,0,62,79,80,0,[3,36291,1],[]],[5,81,0,0,0,0,0,0,[3,36292,0],[[0,82,17,0,83,84,0,0,[3,36292,0],[]]]],[8,0,0,0,0,0,0,0,[3,36292,0],[]]]],[0,85,10,0,0,86,0,0,[3,36292,0],[]]]],[0,54,10,0,0,138,0,0,[1,36293,232],[[0,56,13,0,57,58,59,0,[1,36293,1],[[36294,2,88]]],[0,61,13,0,62,63,64,0,[1,36294,37],[[0,65,17,0,66,67,0,0,[1,36294,37],[]],[36332,2,68]]],[5,64,0,0,0,0,0,0,[1,36332,192],[[0,69,17,0,70,59,0,0,[1,36333,62],[]],[0,71,17,0,72,73,0,0,[1,36395,129],[[36395,2,139]]],[8,0,0,0,0,0,0,0,[1,36523,0],[]]]],[0,56,13,0,57,75,76,0,[3,36523,0],[]],[0,61,13,0,62,77,78,0,[3,36524,0],[]],[5,78,0,0,0,0,0,0,[3,36524,0],[[0,61,13,0,62,79,80,0,[3,36524,0],[]],[5,81,0,0,0,0,0,0,[3,36524,0],[[0,82,17,0,83,84,0,0,[3,36524,0],[]]]],[8,0,0,0,0,0,0,0,[3,36524,0],[]]]],[0,85,10,0,0,86,0,0,[3,36525,0],[]]]],[0,54,10,0,0,140,0,0,[1,36525,235],[[0,56,13,0,57,58,59,0,[1,36526,0],[[36526,2,94]]],[0,61,13,0,62,63,64,0,[1,36526,35],[[0,65,17,0,66,67,0,0,[1,36526,35],[]],[36561,2,68]]],[5,64,0,0,0,0,0,0,[1,36562,197],[[0,69,17,0,70,59,0,0,[1,36562,74],[]],[0,71,17,0,72,73,0,0,[1,36637,122],[[36637,2,141]]],[8,0,0,0,0,0,0,0,[1,36759,0],[]]]],[0,56,13,0,57,75,76,0,[3,36759,0],[]],[0,61,13,0,62,77,78,0,[3,36759,0],[]],[5,78,0,0,0,0,0,0,[3,36759,1],[[0,61,13,0,62,79,80,0,[3,36759,0],[]],[5,81,0,0,0,0,0,0,[3,36759,1],[[0,82,17,0,83,84,0,0,[3,36760,0],[]]]],[8,0,0,0,0,0,0,0,[3,36760,0],[]]]],[0,85,10,0,0,86,0,0,[3,36760,0],[]]]],[0,54,10,0,0,151,0,0,[1,36761,207],[[0,56,13,0,57,58,59,0,[1,36761,1],[[36761,2,91]]],[0,61,13,0,62,63,64,0,[1,36762,33],[[0,65,17,0,66,67,0,0,[1,36762,32],[]],[36795,2,68]]],[5,64,0,0,0,0,0,0,[1,36795,173],[[0,69,17,0,70,59,0,0,[1,36795,56],[]],[0,71,17,0,72,73,0,0,[1,36851,116],[[36851,2,152]]],[8,0,0,0,0,0,0,0,[1,36967,0],[]]]],[0,56,13,0,57,75,76,0,[3,36967,0],[]],[0,61,13,0,62,77,78,0,[3,36967,0],[]],[5,78,0,0,0,0,0,0,[3,36967,1],[[0,61,13,0,62,79,80,0,[3,36967,0],[]],[5,81,0,0,0,0,0,0,[3,36968,0],[[0,82,17,0,83,84,0,0,[3,36968,0],[]]]],[8,0,0,0,0,0,0,0,[3,36968,0],[]]]],[0,85,10,0,0,86,0,0,[3,36968,0],[]]]],[0,54,10,0,0,142,0,0,[1,36969,2767],[[0,56,13,0,57,58,59,0,[1,36969,1],[[36970,2,97]]],[0,61,13,0,62,63,64,0,[1,36970,2629],[[0,65,17,0,66,67,0,0,[0,36970,2629],[[39597,2,153],[39598,5,99]]],[39599,2,100]]],[5,64,0,0,0,0,0,0,[3,39599,1],[[0,69,17,0,70,59,0,0,[3,39599,1],[]],[0,71,17,0,72,73,0,0,[3,39600,0],[]],[8,0,0,0,0,0,0,0,[3,39600,0],[]]]],[0,56,13,0,57,75,76,0,[1,39600,1],[[39601,2,101]]],[0,61,13,0,62,77,78,0,[1,39601,32],[[0,65,17,0,66,102,0,0,[1,39601,31],[]],[39632,2,103]]],[5,78,0,0,0,0,0,0,[1,39633,104],[[0,61,13,0,62,79,80,0,[1,39633,103],[[0,104,17,0,105,84,0,0,[1,39634,102],[[39634,2,144]]],[39736,2,107]]],[5,81,0,0,0,0,0,0,[3,39736,0],[[0,82,17,0,83,84,0,0,[3,39736,0],[]]]],[8,0,0,0,0,0,0,0,[1,39736,1],[]]]],[0,85,10,0,0,86,0,0,[3,39737,0],[]]]],[0,9,10,0,0,11,0,0,[1,39737,96],[[0,12,13,0,14,15,0,0,[1,39738,95],[[0,16,17,0,18,19,0,0,[1,39738,95],[[39738,2,20]]]]]]],[0,154,10,0,0,0,0,0,[1,39833,20],[[0,25,17,0,26,155,156,0,[1,39834,18],[[39835,2,157],[39852,2,158]]],[0,159,13,0,160,161,0,0,[1,39852,1],[]]]]]]],[[1,36,10,0,0,0,0,0,[1,32383,2957],[[0,37,17,0,38,39,0,0,[1,32383,2869],[[32384,2,40]]],[0,41,17,0,42,0,0,0,[1,35252,52],[]],[0,43,17,0,44,45,0,0,[1,35304,36],[]]]],[2,46,10,0,0,0,0,0,[1,39855,2242],[[0,47,17,0,48,0,0,0,[1,39855,2242],[]]]]],[1,1,0,0]],[162,163,164,0,[],[1,42098,8440],[],[[165,0,166,[],[1,43994,4307],[[0,54,10,0,0,55,0,0,[1,43995,416],[[0,56,13,0,57,58,59,0,[1,43995,1],[[43996,2,60]]],[0,61,13,0,62,63,64,0,[1,43996,51],[[0,65,17,0,66,67,0,0,[1,43996,50],[]],[44046,2,68]]],[5,64,0,0,0,0,0,0,[1,44047,362],[[0,69,17,0,70,59,0,0,[1,44048,158],[]],[0,71,17,0,72,73,0,0,[1,44206,203],[[44207,2,74]]],[8,0,0,0,0,0,0,0,[1,44408,0],[]]]],[0,56,13,0,57,75,76,0,[3,44409,0],[]],[0,61,13,0,62,77,78,0,[3,44409,0],[]],[5,78,0,0,0,0,0,0,[3,44409,1],[[0,61,13,0,62,79,80,0,[3,44409,0],[]],[5,81,0,0,0,0,0,0,[3,44409,1],[[0,82,17,0,83,84,0,0,[3,44410,0],[]]]],[8,0,0,0,0,0,0,0,[3,44410,0],[]]]],[0,85,10,0,0,86,0,0,[3,44411,0],[]]]],[0,54,10,0,0,87,0,0,[1,44411,139],[[0,56,13,0,57,58,59,0,[1,44412,1],[[44412,2,88]]],[0,61,13,0,62,63,64,0,[1,44413,29],[[0,65,17,0,66,67,0,0,[1,44413,27],[]],[44442,2,68]]],[5,64,0,0,0,0,0,0,[1,44442,108],[[0,69,17,0,70,59,0,0,[1,44442,28],[]],[0,71,17,0,72,73,0,0,[1,44470,78],[[44470,2,89]]],[8,0,0,0,0,0,0,0,[1,44549,0],[]]]],[0,56,13,0,57,75,76,0,[3,44549,0],[]],[0,61,13,0,62,77,78,0,[3,44549,0],[]],[5,78,0,0,0,0,0,0,[3,44549,1],[[0,61,13,0,62,79,80,0,[3,44549,0],[]],[5,81,0,0,0,0,0,0,[3,44550,0],[[0,82,17,0,83,84,0,0,[3,44550,0],[]]]],[8,0,0,0,0,0,0,0,[3,44550,0],[]]]],[0,85,10,0,0,86,0,0,[3,44550,0],[]]]],[0,54,10,0,0,93,0,0,[1,44551,151],[[0,56,13,0,57,58,59,0,[1,44551,1],[[44552,2,94]]],[0,61,13,0,62,63,64,0,[1,44552,24],[[0,65,17,0,66,67,0,0,[1,44552,24],[]],[44577,2,68]]],[5,64,0,0,0,0,0,0,[1,44578,123],[[0,69,17,0,70,59,0,0,[1,44578,31],[]],[0,71,17,0,72,73,0,0,[1,44610,91],[[44610,2,95]]],[8,0,0,0,0,0,0,0,[1,44701,0],[]]]],[0,56,13,0,57,75,76,0,[3,44701,0],[]],[0,61,13,0,62,77,78,0,[3,44702,0],[]],[5,78,0,0,0,0,0,0,[3,44702,0],[[0,61,13,0,62,79,80,0,[3,44702,0],[]],[5,81,0,0,0,0,0,0,[3,44702,0],[[0,82,17,0,83,84,0,0,[3,44702,0],[]]]],[8,0,0,0,0,0,0,0,[3,44702,0],[]]]],[0,85,10,0,0,86,0,0,[3,44703,0],[]]]],[0,54,10,0,0,90,0,0,[1,44704,140],[[0,56,13,0,57,58,59,0,[1,44705,1],[[44706,2,91]]],[0,61,13,0,62,63,64,0,[1,44706,27],[[0,65,17,0,66,67,0,0,[1,44707,26],[]],[44733,2,68]]],[5,64,0,0,0,0,0,0,[1,44734,108],[[0,69,17,0,70,59,0,0,[1,44734,30],[]],[0,71,17,0,72,73,0,0,[1,44764,78],[[44764,2,92]]],[8,0,0,0,0,0,0,0,[1,44842,0],[]]]],[0,56,13,0,57,75,76,0,[3,44842,0],[]],[0,61,13,0,62,77,78,0,[3,44842,0],[]],[5,78,0,0,0,0,0,0,[3,44843,0],[[0,61,13,0,62,79,80,0,[3,44843,0],[]],[5,81,0,0,0,0,0,0,[3,44843,0],[[0,82,17,0,83,84,0,0,[3,44843,0],[]]]],[8,0,0,0,0,0,0,0,[3,44843,0],[]]]],[0,85,10,0,0,86,0,0,[3,44843,0],[]]]],[0,54,10,0,0,96,0,0,[1,44844,2995],[[0,56,13,0,57,58,59,0,[1,44845,0],[[44845,2,97]]],[0,61,13,0,62,63,64,0,[1,44846,2819],[[0,65,17,0,66,67,0,0,[0,44846,2819],[[47664,2,167],[47664,5,99]]],[47665,2,100]]],[5,64,0,0,0,0,0,0,[3,47665,1],[[0,69,17,0,70,59,0,0,[3,47666,0],[]],[0,71,17,0,72,73,0,0,[3,47666,0],[]],[8,0,0,0,0,0,0,0,[3,47666,0],[]]]],[0,56,13,0,57,75,76,0,[1,47666,1],[[47667,2,101]]],[0,61,13,0,62,77,78,0,[1,47667,36],[[0,65,17,0,66,102,0,0,[1,47668,34],[]],[47703,2,103]]],[5,78,0,0,0,0,0,0,[1,47703,135],[[0,61,13,0,62,79,80,0,[1,47703,134],[[0,104,17,0,105,84,0,0,[1,47704,133],[[47704,2,106]]],[47837,2,107]]],[5,81,0,0,0,0,0,0,[3,47837,1],[[0,82,17,0,83,84,0,0,[3,47838,0],[]]]],[8,0,0,0,0,0,0,0,[1,47838,0],[]]]],[0,85,10,0,0,86,0,0,[3,47839,0],[]]]],[0,9,10,0,0,11,0,0,[1,47840,111],[[0,12,13,0,14,15,0,0,[1,47841,109],[[0,16,17,0,18,19,0,0,[1,47842,108],[[47843,2,20]]]]]]],[0,108,10,0,0,0,0,0,[1,47950,33],[[0,43,17,0,44,109,0,0,[1,47951,33],[]]]],[0,9,10,0,0,11,0,0,[1,47985,292],[[0,12,13,0,14,15,0,0,[1,47985,292],[[0,16,17,0,18,19,0,0,[1,47986,291],[[47987,2,20]]]]]]],[0,43,17,0,44,168,0,0,[1,48277,22],[]]]]],[[1,36,10,0,0,0,0,0,[1,42102,1892],[[0,37,17,0,38,39,0,0,[1,42102,1840],[[42103,2,40]]],[0,41,17,0,42,0,0,0,[1,43942,26],[]],[0,43,17,0,44,45,0,0,[1,43968,25],[]]]],[2,46,10,0,0,0,0,0,[1,48303,2236],[[0,47,17,0,48,0,0,0,[1,48303,2236],[]]]]],[1,1,0,0]]],[],[],[6,6,0,0]];
 </script>
 <script type="text/javascript">
 window.output["strings"] = [];
 </script>
 <script type="text/javascript">
-window.output["strings"] = window.output["strings"].concat(["*","*Simple Php Form With Framework","*/Users/medcury/master_robot_framework/testcases/master/simple_php_form_with_framework.robot","*testcases/master/simple_php_form_with_framework.robot","*Verify registration form with single single fault firstname","*Single_Fault_Firstname","*Open browser student registration form","*homepage","*Open Browser","*SeleniumLibrary","*<p>Opens a new browser instance to the optional <code>url\x3c/code>.\x3c/p>","*${WEB_URL}, ${WEB_BROWSER}","*Opening browser 'chrome' to base url '<a href=\"https://form.jotform.com/212934779973474\">https://form.jotform.com/212934779973474\x3c/a>'.","*Maximize Browser Window","*<p>Maximizes current browser window.\x3c/p>","*Sleep","*BuiltIn","*<p>Pauses the test executed for the given time.\x3c/p>","*2","*Slept 2 seconds","*Wait student registration load complete","*Wait Until Element Contains","*<p>Waits until the element <code>locator\x3c/code> contains <code>text\x3c/code>.\x3c/p>","*//*[@id='header_1'], ${test_data_form_name}","*Verify firstname is empty","*Get Value","*<p>Returns the value attribute of the element identified by <code>locator\x3c/code>.\x3c/p>","*//*[@id='input_48']","*${firstname}","*${firstname} = ","*Should Be Equal","*<p>Fails if the given objects are unequal.\x3c/p>","*${firstname}, ${EMPTY}","*Input and verify lastname","*Input Text","*<p>Types the given <code>text\x3c/code> into the text field identified by <code>locator\x3c/code>.\x3c/p>","*//*[@id='input_49'], ${test_data_firstname}","*Typing text 'studentFirstName' into text field '//*[@id='input_49']'.","*//*[@id='input_49']","*${lastname}","*${lastname} = studentFirstName","*${lastname}, ${test_data_firstname}","*Input and verify gender with male","*Select From List By Value","*<p>Selects options from selection list <code>locator\x3c/code> by <code>values\x3c/code>.\x3c/p>","*//*[@id='input_3'], ${test_data_gender}","*Selecting options from selection list '//*[@id='input_3']' by value Male.","*//*[@id='input_3']","*${gender}","*${gender} = Male","*${gender}, ${test_data_gender}","*Input and verify student_id","*//*[@id='input_14'], ${test_data_student_id}","*Typing text '6299999999' into text field '//*[@id='input_14']'.","*//*[@id='input_14']","*${student_id}","*${student_id} = 6299999999","*${student_id}, ${test_data_student_id}","*Input and verify mobile_number","*//*[@id='input_27_full'], ${test_data_mobile_number}","*Typing text '0899999999' into text field '//*[@id='input_27_full']'.","*//*[@id='input_27_full']","*${mobile_number}","*${mobile_number} = (089) 999-9999","*${mobile_number}, (089) 999-9999","*Input and verify email","*//*[@id='input_6'], ${test_data_email}","*Typing text 'studentName@chula.ac.th' into text field '//*[@id='input_6']'.","*//*[@id='input_6']","*${email}","*${email} = studentName@chula.ac.th","*${email}, ${test_data_email}","*Click study time","*Click Element","*commonKeywords","*<p>${locator} - could be any selenium locator and webelement object ${timeout} - &lt;optional&gt; Make sure that 15 can be accessed globally\x3c/p>","*//*[@id='label_input_51_0']","*Wait Until Element Is Visible","*<p>Waits until the element <code>locator\x3c/code> is visible.\x3c/p>","*${locator}, timeout=${timeout}","*<p>Click the element identified by <code>locator\x3c/code>.\x3c/p>","*${locator}","*Clicking element '//*[@id='label_input_51_0']'.","*Click submit application","*//*[@id='form-pagebreak-next_76']","*Clicking element '//*[@id='form-pagebreak-next_76']'.","*Verify firstname display error message","*//*[@id='cid_48']//*[@class='form-error-message'], ${test_data_error_message}","*Reload Page","*<p>Simulates user reloading page.\x3c/p>","*Input and verify firstname","*//*[@id='input_48'], ${test_data_firstname}","*Typing text 'studentFirstName' into text field '//*[@id='input_48']'.","*${firstname} = studentFirstName","*${firstname}, ${test_data_firstname}","*Verify lastname display error message","*//*[@id='cid_49']//*[@class='form-error-message'], ${test_data_error_message}","*Verify gender display error message","*//*[@id='cid_3']//*[@class='form-error-message'], ${test_data_error_message}","*Verify student_id display error message","*//*[@id='id_14']//*[@class='form-error-message'], ${test_data_error_message}","*Verify mobile display error message","*//*[@id='cid_27']//*[@class='form-error-message'], ${test_data_error_message}","*Verify email display error message","*//*[@id='cid_6']//*[@class='form-error-message'], ${test_data_error_message}","*Verify study time display error message","*//*[@id='cid_51']//*[@class='form-error-message'], ${test_data_error_message}","*Verify message after click submit form","*//*[@id='cid_84'], ${test_data_sccess_submit_message}","*Close All Browsers","*<p>Closes all open browsers and resets the browser cache.\x3c/p>","*Error in file '/Users/medcury/master_robot_framework/testcases/master/simple_php_form_with_framework.robot' on line 23: Setting 'Tags' is allowed only once. Only the first value is used.","*Error in file '/Users/medcury/master_robot_framework/testcases/master/simple_php_form_with_framework.robot' on line 36: Setting 'Tags' is allowed only once. Only the first value is used.","*Error in file '/Users/medcury/master_robot_framework/testcases/master/simple_php_form_with_framework.robot' on line 49: Setting 'Tags' is allowed only once. Only the first value is used.","*Error in file '/Users/medcury/master_robot_framework/testcases/master/simple_php_form_with_framework.robot' on line 62: Setting 'Tags' is allowed only once. Only the first value is used.","*Error in file '/Users/medcury/master_robot_framework/testcases/master/simple_php_form_with_framework.robot' on line 75: Setting 'Tags' is allowed only once. Only the first value is used.","*Error in file '/Users/medcury/master_robot_framework/testcases/master/simple_php_form_with_framework.robot' on line 88: Setting 'Tags' is allowed only once. Only the first value is used.","*Error in file '/Users/medcury/master_robot_framework/testcases/master/simple_php_form_with_framework.robot' on line 101: Setting 'Tags' is allowed only once. Only the first value is used."]);
+window.output["strings"] = window.output["strings"].concat(["*","*Homework","*D:\\CEDT-3_02\\cu_robot_framework\\testcases\\homework","*testcases/homework","*Tc01 Required Validation","*D:\\CEDT-3_02\\cu_robot_framework\\testcases\\homework\\tc01_required_validation.robot","*testcases/homework/tc01_required_validation.robot","*TC01 Required Fields Validation","*<p>All fields are required. If blank, show validation message\x3c/p>","*Click Button By Text","*keywords","*Submit","*Wait Until Keyword Succeeds","*BuiltIn","*<p>Runs the specified keyword and retries if it fails.\x3c/p>","*10s    500ms    Click Element    xpath=//button[normalize-space(.)=\"${text}\"] | //a[normalize-space(.)=\"${text}\"]","*Click Element","*SeleniumLibrary","*<p>Click the element identified by <code>locator\x3c/code>.\x3c/p>","*xpath=//button[normalize-space(.)=\"${text}\"] | //a[normalize-space(.)=\"${text}\"]","*Clicking element 'xpath=//button[normalize-space(.)=\"Submit\"] | //a[normalize-space(.)=\"Submit\"]'.","*Verify Required Messages Present","*Verify Validation Shown","*10s    500ms    Invalid Field Should Exist","*Invalid Field Should Exist","*Execute Javascript","*<p>Executes the given JavaScript code with possible arguments.\x3c/p>","*return document.querySelectorAll('[aria-invalid=\"true\"]').length;","*${cnt}","*Executing JavaScript:\nreturn document.querySelectorAll('[aria-invalid=\"true\"]').length;\nWithout any arguments.","*${cnt} = 0","*Should Be True","*<p>Fails if the given condition is not true.\x3c/p>","*${cnt} &gt; 0","*'0 &gt; 0' should be true.","*${cnt} = 1","*Open Booking Page","*Open Browser","*<p>Opens a new browser instance to the optional <code>url\x3c/code>.\x3c/p>","*${URL}    ${BROWSER}","eNqly8EJwzAMAMBVRD7+2f+SpCN0hKIINTLElpFl0mwfOkPfx70a11x32EzPzgaBxLRwAFfYsDMMOyDMCGL8WSZxb/2RUsOKdpHGM397do6kJZVL1Pl4Di/vrsOIFxL0vfmPp/WPPCdcQ7wBmHNADw==","*Maximize Browser Window","*<p>Maximizes current browser window.\x3c/p>","*Wait Until Page Contains","*<p>Waits until <code>text\x3c/code> appears on the current page.\x3c/p>","*Booking    ${TIMEOUT}","*Close Booking Page","*Close Browser","*<p>Closes the current browser.\x3c/p>","*Tc02 Submit Success","*D:\\CEDT-3_02\\cu_robot_framework\\testcases\\homework\\tc02_submit_success.robot","*testcases/homework/tc02_submit_success.robot","*TC02 Submit Success","*<p>After click submit button show “Thanks for submitting!”\x3c/p>","*Input By Label","*First Name    Nitchakan","*Set Variable","*<p>Returns the given values which can then be assigned to a variables.\x3c/p>","*xpath=//*[normalize-space(.)=\"${label}\"]/following::input[1]","*${input_locator}","*${input_locator} = xpath=//*[normalize-space(.)=\"First Name\"]/following::input[1]","*Run Keyword And Return Status","*<p>Runs the specified keyword and returns the status as a Boolean value.\x3c/p>","*Wait Until Element Is Visible    ${input_locator}    2s","*${is_input}","*Wait Until Element Is Visible","*<p>Waits until the element <code>locator\x3c/code> is visible.\x3c/p>","*${input_locator}    2s","*${is_input} = True","*Clear Element Text","*<p>Clears the value of the text-input-element identified by <code>locator\x3c/code>.\x3c/p>","*Input Text","*<p>Types the given <code>text\x3c/code> into the text field identified by <code>locator\x3c/code>.\x3c/p>","*${input_locator}    ${value}","*Typing text 'Nitchakan' into text field 'xpath=//*[normalize-space(.)=\"First Name\"]/following::input[1]'.","*xpath=//*[normalize-space(.)=\"${label}\"]/following::select[1]","*${select_locator}","*Wait Until Element Is Visible    ${select_locator}    2s","*${is_select}","*Select From List By Value    ${select_locator}    ${value}","*${ok_by_value}","*not ${ok_by_value}","*Select From List By Label","*<p>Selects options from selection list <code>locator\x3c/code> by <code>labels\x3c/code>.\x3c/p>","*${select_locator}    ${value}","*Select Combobox By Label And Value","*${label}    ${value}","*Last Name    Kongkangam","*${input_locator} = xpath=//*[normalize-space(.)=\"Last Name\"]/following::input[1]","*Typing text 'Kongkangam' into text field 'xpath=//*[normalize-space(.)=\"Last Name\"]/following::input[1]'.","*Email Address    test@email.com","*${input_locator} = xpath=//*[normalize-space(.)=\"Email Address\"]/following::input[1]","*Typing text 'test@email.com' into text field 'xpath=//*[normalize-space(.)=\"Email Address\"]/following::input[1]'.","*Phone    0812345678","*${input_locator} = xpath=//*[normalize-space(.)=\"Phone\"]/following::input[1]","*Typing text '0812345678' into text field 'xpath=//*[normalize-space(.)=\"Phone\"]/following::input[1]'.","*Number of adults    2","*${input_locator} = xpath=//*[normalize-space(.)=\"Number of adults\"]/following::input[1]","*\x3c/td>\x3c/tr><tr><td colspan=\"3\"><a href=\"selenium-screenshot-22.png\"><img src=\"selenium-screenshot-22.png\" width=\"800px\">\x3c/a>","*Element 'xpath=//*[normalize-space(.)=\"Number of adults\"]/following::input[1]' not visible after 2 seconds.","*${is_input} = False","*${select_locator} = xpath=//*[normalize-space(.)=\"Number of adults\"]/following::select[1]","*${select_locator}    2s","*${is_select} = True","*Select From List By Value","*<p>Selects options from selection list <code>locator\x3c/code> by <code>values\x3c/code>.\x3c/p>","*Selecting options from selection list 'xpath=//*[normalize-space(.)=\"Number of adults\"]/following::select[1]' by value 2.","*${ok_by_value} = True","*Verify Submit Success","*Thanks for submitting!    15s","*Tc03 Field Type","*D:\\CEDT-3_02\\cu_robot_framework\\testcases\\homework\\tc03_field_type.robot","*testcases/homework/tc03_field_type.robot","*TC03 Verify Field Type","*<p>Text = name/email, Integer = mobile/adults\x3c/p>","*First Name    ABCDEF","*Typing text 'ABCDEF' into text field 'xpath=//*[normalize-space(.)=\"First Name\"]/following::input[1]'.","*Last Name    TESTING","*Typing text 'TESTING' into text field 'xpath=//*[normalize-space(.)=\"Last Name\"]/following::input[1]'.","*Email Address    robot@test.com","*Typing text 'robot@test.com' into text field 'xpath=//*[normalize-space(.)=\"Email Address\"]/following::input[1]'.","*Phone    0999999999","*Typing text '0999999999' into text field 'xpath=//*[normalize-space(.)=\"Phone\"]/following::input[1]'.","*Number of adults    3","*\x3c/td>\x3c/tr><tr><td colspan=\"3\"><a href=\"selenium-screenshot-23.png\"><img src=\"selenium-screenshot-23.png\" width=\"800px\">\x3c/a>","*Selecting options from selection list 'xpath=//*[normalize-space(.)=\"Number of adults\"]/following::select[1]' by value 3.","*Tc04 Missing One Field","*D:\\CEDT-3_02\\cu_robot_framework\\testcases\\homework\\tc04_missing_one_field.robot","*testcases/homework/tc04_missing_one_field.robot","*TC04 Missing One Field Should Show Validation","*<p>Leave Email blank → must show validation\x3c/p>","*Reload Page","*Go To","*<p>Navigates the current browser window to the provided <code>url\x3c/code>.\x3c/p>","*${URL}","eNqly0sKgCAQANCriBt3ug+1I3SEGGRSwR86Ut4+OkPrxzsallg8mz0xoYGFjpfhgaiNTakGBfpyVd7xGZFQuppVXqESpn1SPked3aFxAcg3+pjbH1krsOIFzjg3Ew==","*First Name    nitchakan","*Typing text 'nitchakan' into text field 'xpath=//*[normalize-space(.)=\"First Name\"]/following::input[1]'.","*Last Name    kongkangam","*Typing text 'kongkangam' into text field 'xpath=//*[normalize-space(.)=\"Last Name\"]/following::input[1]'.","*Phone    000","*Typing text '000' into text field 'xpath=//*[normalize-space(.)=\"Phone\"]/following::input[1]'.","*Number of adults    1","*\x3c/td>\x3c/tr><tr><td colspan=\"3\"><a href=\"selenium-screenshot-24.png\"><img src=\"selenium-screenshot-24.png\" width=\"800px\">\x3c/a>","*Selecting options from selection list 'xpath=//*[normalize-space(.)=\"Number of adults\"]/following::select[1]' by value 1.","*${cnt} = 2","*Tc05 Invalid Email","*D:\\CEDT-3_02\\cu_robot_framework\\testcases\\homework\\tc05_invalid_email.robot","*testcases/homework/tc05_invalid_email.robot","*TC05 Invalid Email Should Show Validation","*<p>Invalid email format should trigger validation\x3c/p>","*Email Address    abc","*Typing text 'abc' into text field 'xpath=//*[normalize-space(.)=\"Email Address\"]/following::input[1]'.","*\x3c/td>\x3c/tr><tr><td colspan=\"3\"><a href=\"selenium-screenshot-25.png\"><img src=\"selenium-screenshot-25.png\" width=\"800px\">\x3c/a>","*Verify Email Field Invalid","*const el = document.querySelector('input[aria-label*=\"Email\" i], input[name*=\"email\" i]');    return el ? el.getAttribute('aria-invalid') : null;","*${is_invalid}","*Executing JavaScript:\nconst el = document.querySelector('input[aria-label*=\"Email\" i], input[name*=\"email\" i]');return el ? el.getAttribute('aria-invalid') : null;\nWithout any arguments.","*${is_invalid} = true","*Should Be Equal","*<p>Fails if the given objects are unequal.\x3c/p>","*${is_invalid}    true","*Tc06 Submit Twice","*D:\\CEDT-3_02\\cu_robot_framework\\testcases\\homework\\tc06_submit_twice.robot","*testcases/homework/tc06_submit_twice.robot","*TC06 Submit Twice Still Show Success","*<p>After successful submit, submit again should still show thanks (or stay success state)\x3c/p>","*\x3c/td>\x3c/tr><tr><td colspan=\"3\"><a href=\"selenium-screenshot-26.png\"><img src=\"selenium-screenshot-26.png\" width=\"800px\">\x3c/a>","*Thanks for submitting!    10s"]);
 </script>
 <script type="text/javascript">
-window.output["stats"] = [[{"elapsed":"00:00:27","fail":0,"label":"All Tests","pass":1,"skip":0}],[{"elapsed":"00:00:27","fail":0,"label":"Single_Fault_Firstname","pass":1,"skip":0}],[{"elapsed":"00:00:27","fail":0,"id":"s1","label":"Simple Php Form With Framework","name":"Simple Php Form With Framework","pass":1,"skip":0}]];
+window.output["stats"] = [[{"elapsed":"00:00:22","fail":0,"label":"All Tests","pass":6,"skip":0}],[],[{"elapsed":"00:00:51","fail":0,"id":"s1","label":"Homework","name":"Homework","pass":6,"skip":0},{"elapsed":"00:00:07","fail":0,"id":"s1-s1","label":"Homework.Tc01 Required Validation","name":"Tc01 Required Validation","pass":1,"skip":0},{"elapsed":"00:00:08","fail":0,"id":"s1-s2","label":"Homework.Tc02 Submit Success","name":"Tc02 Submit Success","pass":1,"skip":0},{"elapsed":"00:00:09","fail":0,"id":"s1-s3","label":"Homework.Tc03 Field Type","name":"Tc03 Field Type","pass":1,"skip":0},{"elapsed":"00:00:08","fail":0,"id":"s1-s4","label":"Homework.Tc04 Missing One Field","name":"Tc04 Missing One Field","pass":1,"skip":0},{"elapsed":"00:00:10","fail":0,"id":"s1-s5","label":"Homework.Tc05 Invalid Email","name":"Tc05 Invalid Email","pass":1,"skip":0},{"elapsed":"00:00:08","fail":0,"id":"s1-s6","label":"Homework.Tc06 Submit Twice","name":"Tc06 Submit Twice","pass":1,"skip":0}]];
 </script>
 <script type="text/javascript">
-window.output["errors"] = [[8,-16,4,111],[8,-16,4,112],[8,-16,4,113],[8,-16,4,114],[8,-15,4,115],[8,-15,4,116],[8,-15,4,117]];
+window.output["errors"] = [];
 </script>
 <script type="text/javascript">
-window.output["baseMillis"] = 1648468328397;
+window.output["baseMillis"] = 1771603673902;
 </script>
 <script type="text/javascript">
-window.output["generated"] = 27385;
+window.output["generated"] = 50573;
 </script>
 <script type="text/javascript">
 window.output["expand_keywords"] = null;
@@ -1827,7 +2101,7 @@ window.settings = {"defaultLevel":"INFO","minLevel":"INFO","reportURL":"report.h
 </script>
 <title></title>
 </head>
-<body>
+<body data-theme="dark">
 <div id="javascript-disabled">
   <h1>Opening Robot Framework log failed</h1>
   <ul>
@@ -1837,12 +2111,13 @@ window.settings = {"defaultLevel":"INFO","minLevel":"INFO","reportURL":"report.h
   </ul>
 </div>
 <script type="text/javascript">removeJavaScriptDisabledWarning();</script>
-
 <div id="header"></div>
 <div id="statistics-container"></div>
 
 <script type="text/javascript">
 $(document).ready(function() {
+    storage.init();
+    theme.init(storage);
     try {
         var topsuite = window.testdata.suite();
     } catch (error) {
@@ -1850,6 +2125,7 @@ $(document).ready(function() {
         return;
     }
     initLayout(topsuite.name, 'Log');
+    theme.reflectPreference();
     addStatistics();
     addErrors();
     addExecutionLog(topsuite);
@@ -1877,8 +2153,9 @@ function addErrors() {
     var errors = window.testdata.errorIterator();
     if (errors.hasNext()) {
         $.tmpl('errorHeaderTemplate').appendTo($('body'));
-        drawErrorsRecursively(errors, $('#errors'));
+        drawErrorsRecursively(errors, $('#errors .messages'));
     }
+    toggleElement('errors');
 }
 
 function drawErrorsRecursively(errors, target) {
@@ -1890,25 +2167,6 @@ function drawErrorsRecursively(errors, target) {
         // Errors may have moved scroll position. Resetting location re-scrolls.
         if (window.location.hash)
             window.location.replace(window.location.hash);
-        highlightLinkTarget();
-    }
-}
-
-function highlightLinkTarget() {
-    if (window.location.hash) {
-        var target = $(window.location.hash);
-        highlight(target);
-    }
-}
-
-function highlight(element, color) {
-    if (color === undefined)
-        color = 242;
-    if (color < 255) {
-        element.css({'background-color': 'rgb('+color+','+color+','+color+')'});
-        setTimeout(function () { highlight(element, color+1); }, 300);
-    } else {
-        element.css({'background-color': ''});
     }
 }
 
@@ -1924,15 +2182,14 @@ function makeElementVisible(id) {
         util.map(ids, expandElementWithId);
         if (ids.length) {
             expandFailed(window.testdata.findLoaded(util.last(ids)));
-            window.location.hash = '';
             window.location.hash = id;
-            highlightLinkTarget();
+            document.getElementById(id).scrollIntoView();
         }
     });
 }
 
 function addExecutionLog(main) {
-    $('body').append($(testOrTask('<h2>{Test} Execution Log</h2>')),
+    $('body').append('<h2>Execution Log</h2>',
                      $.tmpl('suiteTemplate', main));
 }
 </script>
@@ -1950,7 +2207,7 @@ function addExecutionLog(main) {
 
 <script type="text/x-jquery-tmpl" id="tagStatisticsRowTemplate">
   <tr class="row-${$item.index}">
-    <td class="stats-col-name" title="{{html doc}}">
+    <td class="stats-col-name" title="${doc}">
       <div class="stat-name">
         <span>{{html label}}</span>
         {{if info}}(${info}){{/if}}
@@ -1977,20 +2234,31 @@ function addExecutionLog(main) {
 </script>
 
 <script type="text/x-jquery-tmpl" id="errorHeaderTemplate">
-  <h2>{{= testOrTask('{Test}')}} Execution Errors</h2>
-  <table id="errors"></table>
+  <h2>Execution Errors</h2>
+  <div id="errors">
+    <div class="element-header closed" onclick="toggleElement('errors')">
+      <div class="element-header-toggle" title="Toggle visibility"></div>
+      <div class="label error">ERRORS</div>
+      <div class="name">Errors and warnings during execution</div>
+    </div>
+    <div class="children">
+      <table class="messages"></table>
+    </div>
+  </div>
 </script>
 
 <script type="text/x-jquery-tmpl" id="errorTemplate">
   <tr id="${id}" class="message-row">
-    <td class="error-time">
+    <td class="time">
       {{if link}}
       <a onclick="makeElementVisible('${link}')" href="#${link}" title="Link to details">${date} ${time}</a>
       {{else}}
       ${date} ${time}
       {{/if}}
     </td>
-    <td class="${level.toLowerCase()} level"><span class="label ${level.toLowerCase()}">${level}</span></td>
+    <td class="${level.toLowerCase()} level">
+      <span class="label ${level.toLowerCase()}">${level}</span>
+    </td>
     <td class="message">{{html text}}</td>
     <td class="select-message" onclick="javascript:selectMessage('${id}')" title="Select message text">
       <div></div>
@@ -2000,18 +2268,18 @@ function addExecutionLog(main) {
 
 <script type="text/x-jquery-tmpl" id="suiteTemplate">
   <div id="${id}" class="suite">
-    <div class="element-header closed" onclick="toggleSuite('${id}')">
-      <div class="element-header-left" title="SUITE  {{html name}}  [${status}]">
-        <span class="elapsed" title="Elapsed time">${times.elapsedTime}</span>
-        <span class="label ${status.toLowerCase()}">SUITE</span>
-        <span class="name">{{html name}}</span>
-      </div>
-      <div class="element-header-right" onclick="stopPropagation(event)" title="">
+    <div class="element-header closed" onclick="toggleSuite('${id}')"
+         title="SUITE  {{html name}}  [${status}]">
+      <div class="element-header-toggle" title="Toggle visibility"></div>
+      <div class="label ${status.toLowerCase()}">SUITE</div>
+      <div class="name">{{html name}}</div>
+      <div class="elapsed" title="Elapsed time">${times.elapsedTime}</div>
+      <div class="element-header-menu" onclick="stopPropagation(event)" title="">
         <a class="expand" title="Expand all" href="javascript:expandAll('${id}')"></a>
         <a class="collapse" title="Collapse all" href="javascript:collapseAll('${id}')"></a>
-        <a class="link" title="Link to this suite" href="#${id}" onclick="makeElementVisible('${id}')"></a>
+        <a class="link" onclick="makeElementVisible('${id}')"
+           title="Link to this suite" href="#${id}"></a>
       </div>
-      <div class="element-header-toggle" title="Toggle visibility"></div>
     </div>
     <div class="children">
       <table class="metadata">
@@ -2062,18 +2330,18 @@ function addExecutionLog(main) {
 
 <script type="text/x-jquery-tmpl" id="testTemplate">
   <div id="${id}" class="test">
-    <div class="element-header closed" onclick="toggleTest('${id}')">
-      <div class="element-header-left" title="{{= testOrTask('{TEST}')}}  {{html name}}  [${status}]">
-        <span class="elapsed" title="Elapsed time">${times.elapsedTime}</span>
-        <span class="label ${status.toLowerCase()}">{{= testOrTask('{TEST}')}}</span>
-        <span class="name">{{html name}}</span>
-      </div>
-      <div class="element-header-right" onclick="stopPropagation(event)" title="">
+    <div class="element-header closed" onclick="toggleTest('${id}')"
+         title="{{= testOrTask('{TEST}')}}  {{html name}}  [${status}]">
+      <div class="element-header-toggle" title="Toggle visibility"></div>
+      <div class="label ${status.toLowerCase()}">{{= testOrTask('{TEST}')}}</div>
+      <div class="name">{{html name}}</div>
+      <div class="elapsed" title="Elapsed time">${times.elapsedTime}</div>
+      <div class="element-header-menu" onclick="stopPropagation(event)" title="">
         <a class="expand" title="Expand all" href="javascript:expandAll('${id}')"></a>
         <a class="collapse" title="Collapse all" href="javascript:collapseAll('${id}')"></a>
-        <a class="link" title="Link to this {{= testOrTask('{test}')}}" href="#${id}" onclick="makeElementVisible('${id}')"></a>
+        <a class="link" href="#${id}" onclick="makeElementVisible('${id}')"
+           title="Link to this {{= testOrTask('{test}')}}"></a>
       </div>
-      <div class="element-header-toggle" title="Toggle visibility"></div>
     </div>
     <div class="children">
       <table class="metadata">
@@ -2120,20 +2388,20 @@ function addExecutionLog(main) {
 
 <script type="text/x-jquery-tmpl" id="keywordTemplate">
   <div id="${id}" class="keyword">
-    <div class="element-header closed" onclick="toggleKeyword('${id}')">
-      <div class="element-header-left" title="${type}  {{if name}}{{html fullName}}  {{/if}}[${status}]">
-        <span class="elapsed" title="Elapsed time">${times.elapsedTime}</span>
-        <span class="label keyword ${status.toLowerCase()}">${type}</span>
-        <span>{{html assign}}</span>
-        <span class="name"><span class="parent-name">{{html libname}}{{if libname}} . {{/if}}</span>{{html name}}</span>
-        <span class="arg">{{html arguments}}</span>
-      </div>
-      <div class="element-header-right" onclick="stopPropagation(event)">
+    <div class="element-header closed" onclick="toggleKeyword('${id}')"
+         title="${type}  {{if name}}{{html fullName}}  {{/if}}[${status}]">
+      <div class="element-header-toggle" title="Toggle visibility"></div>
+      <div class="label ${status.toLowerCase()}">${type}</div>
+      {{if assign}}<div class="assign">{{html assign}}&nbsp;=</div>{{/if}}
+      <div class="name">{{if libname}}<span class="parent-name">{{html libname}} . </span>{{/if}}{{html name}}</div>
+      <div class="arg">{{html arguments}}</div>
+      <div class="elapsed" title="Elapsed time">${times.elapsedTime}</div>
+      <div class="element-header-menu" onclick="stopPropagation(event)">
         <a class="expand" title="Expand all" href="javascript:expandAll('${id}')"></a>
         <a class="collapse" title="Collapse all" href="javascript:collapseAll('${id}')"></a>
-        <a class="link" title="Link to this keyword" href="#${id}" onclick="makeElementVisible('${id}')"></a>
+        <a class="link" onclick="makeElementVisible('${id}')"
+           title="Link to this item" href="#${id}"></a>
       </div>
-      <div class="element-header-toggle" title="Toggle visibility"></div>
     </div>
     <div class="children">
       <table class="metadata keyword-metadata">
@@ -2159,6 +2427,12 @@ function addExecutionLog(main) {
           <th>Start / End / Elapsed:</th>
           <td>${times.startTime} / ${times.endTime} / ${times.elapsedTime}</td>
         </tr>
+        {{if message()}}
+        <tr>
+          <th>Message:</th>
+          <td class="message">{{html message()}}</td>
+        </tr>
+        {{/if}}
       </table>
     </div>
   </div>
@@ -2181,6 +2455,7 @@ function addExecutionLog(main) {
   <div id="log-level-selector">
   Log level:
     <select onchange="logLevelSelected(this.options[selectedIndex].value)">
+      <option value="3">WARN</option>
       <option value="2">INFO</option>
       <option value="1">DEBUG</option>
       {{if showTrace()}}<option value="0">TRACE</option>{{/if}}

@@ -5,6 +5,7 @@ Test Teardown    Close All Browsers
 *** Test Cases ***
 Verify registration form with all input field
     [Tags]    All Input
+
     Open Browser    https://form.jotform.com/212934779973474    chrome
     Maximize Browser Window
 
